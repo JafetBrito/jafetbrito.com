@@ -1,0 +1,446 @@
+@charset "UTF-8";
+
+/* =============================================
+   VARIABLES
+   ============================================= */
+:root {
+    --cyan: #00f3ff;
+    --purple: #bc13fe;
+    --pink: #ff003c;
+    --gold: #FFD700;
+    --bg: #050505;
+}
+
+/* =============================================
+   BASE
+   ============================================= */
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+    background-color: var(--bg);
+    color: #fff;
+    cursor: none;
+    overflow-x: hidden;
+}
+
+/* Light mode overrides */
+html.light body { background-color: #f1f5f9; color: #0f172a; cursor: auto; }
+html.light #cursor, html.light #cursor-outline { display: none; }
+
+/* =============================================
+   CUSTOM CURSOR
+   ============================================= */
+.cursor-dot {
+    width: 8px;
+    height: 8px;
+    background: var(--cyan);
+    border-radius: 50%;
+    position: fixed;
+    top: 0; left: 0;
+    pointer-events: none;
+    z-index: 9999;
+    transform: translate(-50%, -50%);
+    transition: transform 0.1s ease, background 0.2s;
+    box-shadow: 0 0 10px var(--cyan), 0 0 20px var(--cyan);
+}
+
+.cursor-outline {
+    width: 36px;
+    height: 36px;
+    border: 1.5px solid rgba(0, 243, 255, 0.5);
+    border-radius: 50%;
+    position: fixed;
+    top: 0; left: 0;
+    pointer-events: none;
+    z-index: 9998;
+    transform: translate(-50%, -50%);
+    transition: width 0.3s ease, height 0.3s ease, border-color 0.3s, transform 0.08s ease;
+}
+
+.cursor-outline.hover {
+    width: 56px;
+    height: 56px;
+    border-color: var(--cyan);
+    background: rgba(0, 243, 255, 0.05);
+}
+
+/* =============================================
+   LOADER
+   ============================================= */
+.loader-screen {
+    position: fixed;
+    inset: 0;
+    background: #000;
+    z-index: 9000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.5s ease;
+}
+
+.loader-screen.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.loader-content { width: 280px; text-align: center; }
+
+.loader-bar-wrap {
+    width: 100%;
+    height: 2px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 9999px;
+    overflow: hidden;
+    margin-bottom: 16px;
+}
+
+.loader-bar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, var(--purple), var(--cyan));
+    border-radius: 9999px;
+    transition: width 0.1s linear;
+    box-shadow: 0 0 12px var(--cyan);
+}
+
+.loader-text {
+    font-size: 11px;
+    color: rgba(0, 243, 255, 0.7);
+    letter-spacing: 0.1em;
+}
+
+/* =============================================
+   NOISE OVERLAY
+   ============================================= */
+.noise-overlay {
+    opacity: 0.025;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+    background-repeat: repeat;
+    background-size: 128px;
+}
+
+/* =============================================
+   GLASS COMPONENTS
+   ============================================= */
+.glass-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255,255,255,0.05);
+}
+
+html.light .glass-card {
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid rgba(0,0,0,0.07);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+}
+
+.glass-btn {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: rgba(255,255,255,0.7);
+}
+
+html.light .glass-btn {
+    background: rgba(255,255,255,0.9);
+    border: 1px solid rgba(0,0,0,0.1);
+    color: #334155;
+}
+
+/* =============================================
+   SECTION LABEL
+   ============================================= */
+.section-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Fira Code', monospace;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: rgba(255,255,255,0.3);
+}
+
+html.light .section-label { color: #94a3b8; }
+
+/* =============================================
+   LINK CARDS
+   ============================================= */
+.link-card {
+    position: relative;
+    padding: 16px;
+    border-radius: 16px;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.06);
+    overflow: hidden;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.15s ease;
+    display: block;
+    color: white;
+    text-decoration: none;
+}
+
+html.light .link-card {
+    background: rgba(255,255,255,0.9);
+    border: 1px solid rgba(0,0,0,0.07);
+    color: #0f172a;
+}
+
+.link-card:hover {
+    border-color: rgba(0, 243, 255, 0.3);
+    box-shadow: 0 0 20px rgba(0, 243, 255, 0.08), 0 8px 32px rgba(0,0,0,0.4);
+}
+
+.link-card-glow {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.link-card:hover .link-card-glow { opacity: 1; }
+
+.link-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: transform 0.2s ease;
+}
+
+.link-card:hover .link-icon { transform: scale(1.1); }
+
+/* =============================================
+   TOOL CARDS
+   ============================================= */
+.tool-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 12px;
+    border-radius: 16px;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.05);
+    transition: background 0.2s, border-color 0.2s, transform 0.15s;
+    color: rgba(255,255,255,0.5);
+    text-decoration: none;
+    font-family: 'Fira Code', monospace;
+    font-size: 11px;
+}
+
+html.light .tool-card {
+    background: rgba(241,245,249,0.8);
+    border: 1px solid rgba(0,0,0,0.07);
+    color: #64748b;
+}
+
+.tool-card:hover {
+    background: rgba(0, 243, 255, 0.05);
+    border-color: rgba(0, 243, 255, 0.2);
+    color: rgba(255,255,255,0.9);
+}
+
+html.light .tool-card:hover {
+    background: rgba(0, 243, 255, 0.08);
+}
+
+/* =============================================
+   PROJECT CARDS
+   ============================================= */
+.project-card {
+    display: block;
+    padding: 16px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.06);
+    overflow: hidden;
+    transition: border-color 0.3s, box-shadow 0.3s, transform 0.15s;
+    text-decoration: none;
+}
+
+html.light .project-card {
+    background: rgba(255,255,255,0.9);
+    border: 1px solid rgba(0,0,0,0.07);
+}
+
+.project-card:hover {
+    border-color: rgba(0,243,255,0.25);
+    box-shadow: 0 0 24px rgba(0,243,255,0.06), 0 12px 40px rgba(0,0,0,0.5);
+}
+
+/* =============================================
+   BLOG CARDS
+   ============================================= */
+.blog-card {
+    padding: 20px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.06);
+    transition: border-color 0.3s, box-shadow 0.3s, transform 0.15s;
+    text-decoration: none;
+    display: block;
+}
+
+html.light .blog-card {
+    background: rgba(255,255,255,0.9);
+    border: 1px solid rgba(0,0,0,0.07);
+}
+
+.blog-card:hover {
+    border-color: rgba(0,243,255,0.2);
+    box-shadow: 0 0 20px rgba(0,243,255,0.05), 0 8px 32px rgba(0,0,0,0.4);
+}
+
+/* =============================================
+   TERMINAL CARD
+   ============================================= */
+.terminal-card {
+    background: rgba(0,0,0,0.6);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 16px;
+    padding: 16px 20px;
+    border-left: 3px solid var(--cyan);
+    box-shadow: -4px 0 20px rgba(0,243,255,0.1);
+}
+
+html.light .terminal-card {
+    background: rgba(15,23,42,0.95);
+}
+
+/* =============================================
+   SOCIAL BUTTONS
+   ============================================= */
+.social-btn {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.social-btn:hover {
+    transform: translateY(-3px) scale(1.1);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+}
+
+/* =============================================
+   AVATAR RING
+   ============================================= */
+.avatar-ring {
+    position: relative;
+    display: inline-block;
+    padding: 3px;
+    border-radius: 26px;
+}
+
+.avatar-ring::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 26px;
+    padding: 3px;
+    background: linear-gradient(135deg, var(--cyan), var(--purple), var(--pink));
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    animation: spin-gradient 4s linear infinite;
+}
+
+@keyframes spin-gradient {
+    0% { filter: hue-rotate(0deg); }
+    100% { filter: hue-rotate(360deg); }
+}
+
+/* =============================================
+   SCAN LINES
+   ============================================= */
+.scan-lines {
+    background: repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 2px,
+        rgba(0,0,0,0.03) 2px,
+        rgba(0,0,0,0.03) 4px
+    );
+}
+
+/* =============================================
+   TAG
+   ============================================= */
+.tag {
+    font-family: 'Fira Code', monospace;
+    font-size: 11px;
+    border-width: 1px;
+    border-style: solid;
+    border-radius: 6px;
+    padding: 2px 8px;
+}
+
+/* =============================================
+   TYPING CURSOR
+   ============================================= */
+.typing-cursor::after {
+    content: '_';
+    animation: blink 1s step-start infinite;
+    color: var(--cyan);
+}
+
+@keyframes blink { 50% { opacity: 0; } }
+
+/* =============================================
+   REVEAL ON SCROLL
+   ============================================= */
+.reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =============================================
+   TILT CARDS — 3D perspective
+   ============================================= */
+.tilt-card {
+    transform-style: preserve-3d;
+    will-change: transform;
+}
+
+/* =============================================
+   THREE.JS CANVAS
+   ============================================= */
+#three-canvas { opacity: 0.7; }
+html.light #three-canvas { opacity: 0.15; }
+
+/* =============================================
+   SCROLLBAR
+   ============================================= */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(0,243,255,0.3); border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(0,243,255,0.6); }
+
+/* =============================================
+   LINE CLAMP
+   ============================================= */
+.line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}

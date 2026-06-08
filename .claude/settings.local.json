@@ -1,0 +1,43 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(copy \"C:\\\\Users\\\\wjaft\\\\Desktop\\\\Oraculo de los algoritmos\\\\DESARROLLADAS\\\\jafetbrito.com\\\\index.html\" \"C:\\\\Users\\\\wjaft\\\\Desktop\\\\Oraculo de los algoritmos\\\\DESARROLLADAS\\\\jafetbrito.com\\\\index-v1-backup.html\")",
+      "Bash(npm --version)",
+      "Bash(uipro init *)",
+      "Bash(cd \"$HOME/.claude\" && uipro init --ai claude 2>&1)",
+      "PowerShell(Get-ChildItem \"$env:USERPROFILE\\\\.claude\\\\skills\\\\\" -Recurse | Select-Object FullName | Head-Object -n 20 2>&1; ls \"$env:USERPROFILE\\\\.claude\\\\skills\\\\\" 2>&1)",
+      "Read(//c/Users/wjaft/Desktop/Oraculo de los algoritmos/DESARROLLADAS/**)",
+      "Bash(npm create *)",
+      "Bash(npm install *)",
+      "Bash(npx tailwindcss *)",
+      "Bash(cp \"C:\\\\Users\\\\wjaft\\\\Desktop\\\\Oraculo de los algoritmos\\\\DESARROLLADAS\\\\jafetbrito.com\\\\perfil.png\" \"C:\\\\Users\\\\wjaft\\\\Desktop\\\\Oraculo de los algoritmos\\\\DESARROLLADAS\\\\jafetbrito-react\\\\public\\\\perfil.png\")",
+      "Bash(cp \"C:\\\\Users\\\\wjaft\\\\Desktop\\\\Oraculo de los algoritmos\\\\DESARROLLADAS\\\\jafetbrito.com\\\\portada.png\" \"C:\\\\Users\\\\wjaft\\\\Desktop\\\\Oraculo de los algoritmos\\\\DESARROLLADAS\\\\jafetbrito-react\\\\public\\\\portada.png\")",
+      "Bash(npm run *)",
+      "Bash(node -e \"const l = require\\('lucide-react'\\); const keys = Object.keys\\(l\\).filter\\(k => k.toLowerCase\\(\\).includes\\('git'\\) || k.toLowerCase\\(\\).includes\\('tube'\\) || k.toLowerCase\\(\\).includes\\('you'\\)\\); console.log\\(keys.slice\\(0,20\\)\\)\")",
+      "Bash(python skills/ui-ux-pro-max/scripts/search.py \"cyberpunk portfolio dark glassmorphism hacker cybersecurity\" --design-system --persist -p \"JafetBrito\" -f markdown)",
+      "Bash(python .claude/skills/ui-ux-pro-max/scripts/search.py \"cyberpunk portfolio dark glassmorphism hacker cybersecurity\" --design-system --persist -p \"JafetBrito\" -f markdown)",
+      "Bash(python .claude/skills/ui-ux-pro-max/scripts/search.py \"animation glassmorphism spotlight hero scroll reveal\" --domain style -n 3)",
+      "Bash(python .claude/skills/ui-ux-pro-max/scripts/search.py \"portfolio hacker\" --stack react)",
+      "Bash(python .claude/skills/ui-ux-pro-max/scripts/search.py \"premium dark elegant tech developer modern\" --domain typography -n 2)",
+      "Bash(python .claude/skills/ui-ux-pro-max/scripts/search.py \"developer portfolio premium dark\" --domain color -n 3)",
+      "Bash(powershell -Command 'Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -like '\\\\''*vite*'\\\\'' } | ForEach-Object { Stop-Process -Id $_.ProcessId -Force -ErrorAction SilentlyContinue }')",
+      "WebFetch(domain:www.wix.com)",
+      "PowerShell(Start-Process explorer -ArgumentList '\"C:\\\\Users\\\\wjaft\\\\Desktop\\\\Oraculo de los algoritmos\\\\DESARROLLADAS\\\\jafetbrito-react\\\\public\"')",
+      "PowerShell(\"Carpeta public abierta en el Explorador\")",
+      "Bash(python -c \"import PIL, numpy; print\\('PIL', PIL.__version__, '| numpy', numpy.__version__\\)\")",
+      "Bash(python scripts/cutout_dragons.py)",
+      "Bash(python -c ' *)",
+      "Bash(npx --yes cloudflared tunnel --url http://localhost:5173)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code} | tiempo: %{time_total}s | tamaño: %{size_download} bytes\\\\n\" https://jason-describes-recognize-saves.trycloudflare.com)",
+      "Bash(curl -s -H \"Accept-Encoding: gzip\" -o /dev/null -w \"encoding: %{content_type}\\\\n\" https://jason-describes-recognize-saves.trycloudflare.com/assets/index-BlENdwVU.js)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code} en %{time_total}s\\\\n\" https://jason-describes-recognize-saves.trycloudflare.com)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(curl -s https://jason-describes-recognize-saves.trycloudflare.com)",
+      "Bash(xargs -n1 basename)",
+      "Bash(awk '{print $5/1024 \" KB\", $9}')",
+      "Bash(awk '{print int\\($5/1024\\)\" KB\"}')",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\\\\n\" http://127.0.0.1:5173)"
+    ]
+  }
+}

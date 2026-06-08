@@ -1,0 +1,16 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "jafet-dev",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "C:\\Users\\wjaft\\Desktop\\Oraculo de los algoritmos\\DESARROLLADAS\\jafetbrito-react\\node_modules\\vite\\bin\\vite.js",
+        "C:\\Users\\wjaft\\Desktop\\Oraculo de los algoritmos\\DESARROLLADAS\\jafetbrito-react",
+        "--port",
+        "5174"
+      ],
+      "port": 5174
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jafet Brito | Portfolio Hub</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'], mono: ['Fira Code', 'monospace'] },
+                    colors: {
+                        cyber: {
+                            dark: '#0a0a0a',
+                            light: '#f8fafc',
+                            cyan: '#00f3ff',
+                            pink: '#ff003c',
+                            purple: '#bc13fe'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Standard CSS (Sin directivas complejas de Tailwind) -->
+    <style>
+        body { 
+            transition: background-color 0.5s, color 0.5s; 
+            font-family: 'Inter', sans-serif; 
+        }
+        .dark body { background-color: #050505; color: #e2e8f0; }
+        .light body { background-color: #f1f5f9; color: #1e293b; }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 5px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: rgba(0, 243, 255, 0.5); border-radius: 9999px; }
+    </style>
+</head>
+<body class="min-h-screen pb-12">
+
+    <!-- Ambient Background -->
+    <div class="fixed inset-0 pointer-events-none opacity-20 dark:opacity-40">
+        <div class="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_50%_-20%,#00f3ff33,transparent_50%)]"></div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="max-w-4xl mx-auto px-4 pt-8 relative z-10">
+        
+        <!-- Controls -->
+        <div class="flex justify-between items-center mb-6">
+            <div class="flex gap-2">
+                <button onclick="toggleLanguage()" class="bg-white/80 dark:bg-black/40 backdrop-blur-md border border-slate-200 dark:border-white/10 shadow-xl px-4 py-2 rounded-full text-xs font-mono font-bold hover:text-cyber-cyan transition-colors">
+                    <span id="lang-label">EN</span>
+                </button>
+            </div>
+            <button onclick="toggleTheme()" class="bg-white/80 dark:bg-black/40 backdrop-blur-md border border-slate-200 dark:border-white/10 shadow-xl p-3 rounded-full hover:text-cyber-cyan transition-colors">
+                <i data-lucide="sun" class="hidden dark:block w-5 h-5"></i>
+                <i data-lucide="moon" class="block dark:hidden w-5 h-5"></i>
+            </button>
+        </div>
+
+        <!-- Header -->
+        <header class="bg-white/80 dark:bg-black/40 backdrop-blur-md border border-slate-200 dark:border-white/10 shadow-xl rounded-[2rem] overflow-hidden mb-8">
+            <div class="h-48 md:h-64 bg-slate-800 relative">
+                <img src="portada.jpg" alt="Portada" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+            </div>
+            
+            <div class="px-8 pb-8 relative">
+                <div class="absolute -top-16 left-8">
+                    <div class="w-32 h-32 rounded-3xl border-4 border-white dark:border-[#0a0a0a] overflow-hidden shadow-2xl rotate-3 hover:rotate-0 transition-transform duration-300 bg-slate-900">
+                        <img src="perfil.jpg" alt="Jafet Brito" class="w-full h-full object-cover">
+                    </div>
+                </div>
+
+                <div class="pt-20 flex flex-col md:flex-row md:items-end justify-between gap-6">
+                    <div>
+                        <h1 class="text-4xl font-extrabold tracking-tight mb-1">Jafet Brito <span class="text-cyber-cyan">_</span></h1>
+                        <p id="profile-title" class="font-mono text-cyber-cyan font-semibold">Specialist in Cybersecurity & Software Engineer</p>
+                    </div>
+                    
+                    <div class="flex gap-3">
+                        <a href="https://t.me/TuUsuario" class="w-12 h-12 rounded-full flex items-center justify-center transition-all hover:scale-110 active:scale-95 shadow-lg bg-[#229ED9] text-white"><i data-lucide="send"></i></a>
+                        <a href="mailto:tu@email.com" class="w-12 h-12 rounded-full flex items-center justify-center transition-all hover:scale-110 active:scale-95 shadow-lg bg-[#EA4335] text-white"><i data-lucide="mail"></i></a>
+                        <a href="tel:+52123456789" class="w-12 h-12 rounded-full flex items-center justify-center transition-all hover:scale-110 active:scale-95 shadow-lg bg-slate-600 text-white"><i data-lucide="phone"></i></a>
+                        <a href="https://wa.me/123456789" class="w-12 h-12 rounded-full flex items-center justify-center transition-all hover:scale-110 active:scale-95 shadow-lg bg-[#25D366] text-white"><i data-lucide="message-circle"></i></a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+            
+            <!-- Left Column: Links & Tools -->
+            <div class="md:col-span-7 space-y-8">
+                
+                <section>
+                    <h2 class="text-sm font-mono uppercase tracking-widest text-slate-500 mb-4 flex items-center gap-2"><i data-lucide="layers" class="w-4 h-4"></i> <span id="sec-portal">Portal de Enlaces</span></h2>
+                    <div class="grid gap-3">
+                        <a href="#" class="flex items-center p-4 rounded-2xl bg-white/80 dark:bg-black/40 backdrop-blur-md border border-slate-200 dark:border-white/10 shadow-xl hover:border-cyber-cyan transition-all group">
+                            <i data-lucide="github" class="w-6 h-6 mr-4 text-cyber-purple"></i>
+                            <div class="flex-1">
+                                <h3 class="font-bold">GitHub</h3>
+                                <p class="text-xs text-slate-500">Source code & Repositories</p>
+                            </div>
+                            <i data-lucide="chevron-right" class="w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                        </a>
+                        <a href="#" class="flex items-center p-4 rounded-2xl bg-white/80 dark:bg-black/40 backdrop-blur-md border border-slate-200 dark:border-white/10 shadow-xl hover:border-cyber-cyan transition-all group">
+                            <i data-lucide="youtube" class="w-6 h-6 mr-4 text-[#FF0000]"></i>
+                            <div class="flex-1">
+                                <h3 class="font-bold">YouTube</h3>
+                                <p class="text-xs text-slate-500">Ingeniería de la Realidad</p>
+                            </div>
+                        </a>
+                        <a href="#" class="flex items-center p-4 rounded-2xl bg-white/80 dark:bg-black/40 backdrop-blur-md border border-slate-200 dark:border-white/10 shadow-xl hover:border-cyber-cyan transition-all group">
+                            <i data-lucide="briefcase" class="w-6 h-6 mr-4 text-cyber-cyan"></i>
+                            <div class="flex-1">
+                                <h3 class="font-bold">Rubics Digital Solutions</h3>
+                                <p class="text-xs text-slate-500">Business Automation SaaS</p>
+                            </div>
+                        </a>
+                        <a href="#" class="flex items-center p-4 rounded-2xl bg-white/80 dark:bg-black/40 backdrop-blur-md border border-slate-200 dark:border-white/10 shadow-xl hover:border-cyber-cyan transition-all group">
+                            <i data-lucide="database" class="w-6 h-6 mr-4 text-amber-500"></i>
+                            <div class="flex-1">
+                                <h3 class="font-bold">Base de Gatos</h3>
+                                <p class="text-xs text-slate-500">Knowledge Management System</p>
+                            </div>
+                        </a>
+                        <a href="#" class="flex items-center p-4 rounded-2xl bg-white/80 dark:bg-black/40 backdrop-blur-md border border-slate-200 dark:border-white/10 shadow-xl hover:border-cyber-cyan transition-all group">
+                            <i data-lucide="shield-check" class="w-6 h-6 mr-4 text-emerald-500"></i>
+                            <div class="flex-1">
+                                <h3 class="font-bold" id="link-cyber">Cyberseguridad</h3>
+                                <p class="text-xs text-slate-500">Security Reports & Pentesting</p>
+                            </div>
+                        </a>
+                    </div>
+                </section>
+
+                <section>
+                    <h2 class="text-sm font-mono uppercase tracking-widest text-slate-500 mb-4 flex items-center gap-2"><i data-lucide="wrench" class="w-4 h-4"></i> <span id="sec-tools">Herramientas Organizadas</span></h2>
+                    <div class="bg-white/80 dark:bg-black/40 backdrop-blur-md border border-slate-200 dark:border-white/10 shadow-xl rounded-3xl p-6 grid grid-cols-2 gap-4">
+                        <a href="#" class="flex flex-col items-center p-4 rounded-2xl bg-slate-100 dark:bg-white/5 hover:bg-cyber-cyan/10 transition-colors">
+                            <i data-lucide="terminal" class="mb-2"></i>
+                            <span class="text-xs font-mono">Scripts</span>
+                        </a>
+                        <a href="#" class="flex flex-col items-center p-4 rounded-2xl bg-slate-100 dark:bg-white/5 hover:bg-cyber-cyan/10 transition-colors">
+                            <i data-lucide="shield-alert" class="mb-2"></i>
+                            <span class="text-xs font-mono">Exploits</span>
+                        </a>
+                        <a href="#" class="flex flex-col items-center p-4 rounded-2xl bg-slate-100 dark:bg-white/5 hover:bg-cyber-cyan/10 transition-colors">
+                            <i data-lucide="cpu" class="mb-2"></i>
+                            <span class="text-xs font-mono">AI Models</span>
+                        </a>
+                        <a href="#" class="flex flex-col items-center p-4 rounded-2xl bg-slate-100 dark:bg-white/5 hover:bg-cyber-cyan/10 transition-colors">
+                            <i data-lucide="hard-drive" class="mb-2"></i>
+                            <span class="text-xs font-mono">Databases</span>
+                        </a>
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- Right Column: Gallery -->
+            <div class="md:col-span-5">
+                <section class="sticky top-8">
+                    <h2 class="text-sm font-mono uppercase tracking-widest text-slate-500 mb-4 flex items-center gap-2"><i data-lucide="image" class="w-4 h-4"></i> <span id="sec-gallery">Galería</span></h2>
+                    <div class="bg-white/80 dark:bg-black/40 backdrop-blur-md border border-slate-200 dark:border-white/10 shadow-xl rounded-3xl p-4 grid grid-cols-2 gap-3">
+                        <div class="aspect-square bg-slate-800 rounded-xl overflow-hidden group relative">
+                            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=300" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all cursor-zoom-in">
+                        </div>
+                        <div class="aspect-square bg-slate-800 rounded-xl overflow-hidden group relative">
+                            <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=300" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all cursor-zoom-in">
+                        </div>
+                        <div class="aspect-square bg-slate-800 rounded-xl overflow-hidden group relative">
+                            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=300" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all cursor-zoom-in">
+                        </div>
+                        <div class="aspect-square bg-slate-800 rounded-xl overflow-hidden group relative flex items-center justify-center border-2 border-dashed border-white/20">
+                            <i data-lucide="plus" class="text-slate-500"></i>
+                        </div>
+                    </div>
+                    
+                    <div id="status-card" class="mt-8 bg-white/80 dark:bg-black/40 backdrop-blur-md border border-slate-200 dark:border-white/10 shadow-xl p-6 rounded-3xl border-l-4 border-l-cyber-cyan">
+                        <p class="text-xs font-mono" id="status-text">System Status: Optimal. Reality encryption active.</p>
+                    </div>
+                </section>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Scripts de Inicialización -->
+    <script>
+        // Inicializar Iconos al cargar la página
+        document.addEventListener("DOMContentLoaded", function() {
+            lucide.createIcons();
+        });
+
+        // State Management para Idioma y Tema
+        let currentLang = 'es';
+        
+        const texts = {
+            es: {
+                label: 'EN',
+                title: 'Especialista en Cyberseguridad e Ingeniero de Software',
+                portal: 'Portal de Enlaces',
+                tools: 'Herramientas Organizadas',
+                gallery: 'Galería de Proyectos',
+                cyber: 'Cyberseguridad',
+                status: 'Estado del Sistema: Óptimo. Encriptación de realidad activa.'
+            },
+            en: {
+                label: 'ES',
+                title: 'Cybersecurity Specialist & Software Engineer',
+                portal: 'Link Portal',
+                tools: 'Organized Tools',
+                gallery: 'Project Gallery',
+                cyber: 'Cybersecurity',
+                status: 'System Status: Optimal. Reality encryption active.'
+            }
+        };
+
+        function toggleTheme() {
+            document.documentElement.classList.toggle('dark');
+        }
+
+        function toggleLanguage() {
+            currentLang = currentLang === 'es' ? 'en' : 'es';
+            updateContent();
+        }
+
+        function updateContent() {
+            const data = texts[currentLang];
+            document.getElementById('lang-label').innerText = data.label;
+            document.getElementById('profile-title').innerText = data.title;
+            document.getElementById('sec-portal').innerText = data.portal;
+            document.getElementById('sec-tools').innerText = data.tools;
+            document.getElementById('sec-gallery').innerText = data.gallery;
+            document.getElementById('link-cyber').innerText = data.cyber;
+            document.getElementById('status-text').innerText = data.status;
+        }
+    </script>
+</body>
+</html>

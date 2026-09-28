@@ -83,7 +83,6 @@ const texts = {
         why3Text: "Cada solución se diseña para tus objetivos, tu presupuesto y tu forma de trabajar. Nada genérico.",
         ctaTitle: "¿Listo para proteger y hacer crecer tu negocio?",
         ctaText: "Cuéntame tu idea, tu problema o tu duda de seguridad. Te respondo personalmente y te explico, con claridad, cómo puedo ayudarte.",
-        ctaWhatsapp: "Escríbeme por WhatsApp",
         ctaEmail: "Enviar un correo",
         ctaTelegram: "Telegram",
         labCat: "Videojuego web de aventura y hacking.",
@@ -215,7 +214,6 @@ const texts = {
         pfIgPrivate: "Cuenta privada · sígueme para ver mis fotos",
         pfIgBtn: "Seguir",
         langBadge: "Disponible en 3 idiomas",
-        langMenu: "Idioma",
         themeMenu: "Tema",
         themeDark: "Oscuro",
         themeLight: "Claro",
@@ -239,24 +237,12 @@ const texts = {
         promoClose: "Ahora no",
         hireLabel: "Contrátame",
         hireTitle: "¿Tienes un negocio o un proyecto en mente?",
-        hireText: "Cuéntame qué necesitas y te respondo personalmente con una propuesta clara. Sin compromiso.",
-        hireName: "Tu nombre",
-        hireContact: "Tu correo o teléfono",
-        hireType: "¿Qué necesitas?",
-        hireOptSec: "Ciberseguridad / pentesting",
-        hireOptAi: "Inteligencia artificial",
-        hireOptAuto: "Automatización de procesos",
-        hireOptApp: "Aplicación móvil o web",
-        hireOptSoft: "Software a la medida",
-        hireOptWeb: "Sitio web",
-        hireOptOther: "Otro / asesoría",
-        hireMsg: "Cuéntame de tu proyecto",
-        hireMsgPh: "Ej.: Tengo una clínica y quiero que mis pacientes agenden citas desde el celular…",
-        hireSendEmail: "Enviar por correo",
-        hireSendWa: "Enviar por WhatsApp",
-        hireDirect: "O escríbeme directo:",
-        hireRequired: "Escribe tu nombre y cuéntame de tu proyecto.",
-        hireSubject: "Nuevo proyecto desde jafetbrito.com"
+        hireText: "Elige el medio que prefieras y cuéntame qué necesitas. Te respondo personalmente con una propuesta clara. Sin compromiso.",
+        hireEmailBtn: "Escríbeme un correo",
+        hireQrTitle: "Escanea y guarda mi contacto",
+        hireQrText: "Apunta la cámara de tu celular al código y mi tarjeta de contacto se agrega a tu agenda.",
+        hireVcf: "Descargar contacto (.vcf)",
+        hireQrMade: "Código creado con QR JB"
     },
     en: {
         label: 'ES',
@@ -335,7 +321,6 @@ const texts = {
         why3Text: "Every solution is designed around your goals, your budget and the way you work. Nothing generic.",
         ctaTitle: "Ready to protect and grow your business?",
         ctaText: "Tell me about your idea, your problem or your security concern. I'll reply personally and explain clearly how I can help.",
-        ctaWhatsapp: "Message me on WhatsApp",
         ctaEmail: "Send an email",
         ctaTelegram: "Telegram",
         labCat: "Web adventure and hacking game.",
@@ -467,7 +452,6 @@ const texts = {
         pfIgPrivate: "Private account · follow me to see my photos",
         pfIgBtn: "Follow",
         langBadge: "Available in 3 languages",
-        langMenu: "Language",
         themeMenu: "Theme",
         themeDark: "Dark",
         themeLight: "Light",
@@ -491,24 +475,12 @@ const texts = {
         promoClose: "Not now",
         hireLabel: "Hire me",
         hireTitle: "Have a business or a project in mind?",
-        hireText: "Tell me what you need and I'll reply personally with a clear proposal. No strings attached.",
-        hireName: "Your name",
-        hireContact: "Your email or phone",
-        hireType: "What do you need?",
-        hireOptSec: "Cybersecurity / pentesting",
-        hireOptAi: "Artificial intelligence",
-        hireOptAuto: "Process automation",
-        hireOptApp: "Mobile or web app",
-        hireOptSoft: "Custom software",
-        hireOptWeb: "Website",
-        hireOptOther: "Other / consulting",
-        hireMsg: "Tell me about your project",
-        hireMsgPh: "E.g.: I run a clinic and want my patients to book appointments from their phones…",
-        hireSendEmail: "Send by email",
-        hireSendWa: "Send via WhatsApp",
-        hireDirect: "Or reach me directly:",
-        hireRequired: "Please add your name and tell me about your project.",
-        hireSubject: "New project from jafetbrito.com"
+        hireText: "Pick whichever channel you prefer and tell me what you need. I'll reply personally with a clear proposal. No strings attached.",
+        hireEmailBtn: "Send me an email",
+        hireQrTitle: "Scan to save my contact",
+        hireQrText: "Point your phone camera at the code and my contact card goes straight into your address book.",
+        hireVcf: "Download contact (.vcf)",
+        hireQrMade: "Code made with QR JB"
     },
     fr: {
         label: "FR",
@@ -587,7 +559,6 @@ const texts = {
         why3Text: "Chaque solution est conçue selon vos objectifs, votre budget et votre façon de travailler. Rien de générique.",
         ctaTitle: "Prêt à protéger et faire grandir votre entreprise ?",
         ctaText: "Parlez-moi de votre idée, de votre problème ou de votre question de sécurité. Je vous réponds personnellement et vous explique clairement comment je peux vous aider.",
-        ctaWhatsapp: "Écrivez-moi sur WhatsApp",
         ctaEmail: "Envoyer un e-mail",
         ctaTelegram: "Telegram",
         labCat: "Jeu web d'aventure et de hacking.",
@@ -719,7 +690,6 @@ const texts = {
         pfIgPrivate: "Compte privé · suivez-moi pour voir mes photos",
         pfIgBtn: "Suivre",
         langBadge: "Disponible en 3 langues",
-        langMenu: "Langue",
         themeMenu: "Thème",
         themeDark: "Sombre",
         themeLight: "Clair",
@@ -743,24 +713,12 @@ const texts = {
         promoClose: "Plus tard",
         hireLabel: "Engagez-moi",
         hireTitle: "Vous avez une entreprise ou un projet en tête ?",
-        hireText: "Dites-moi ce dont vous avez besoin et je vous réponds personnellement avec une proposition claire. Sans engagement.",
-        hireName: "Votre nom",
-        hireContact: "Votre e-mail ou téléphone",
-        hireType: "De quoi avez-vous besoin ?",
-        hireOptSec: "Cybersécurité / pentesting",
-        hireOptAi: "Intelligence artificielle",
-        hireOptAuto: "Automatisation des processus",
-        hireOptApp: "Application mobile ou web",
-        hireOptSoft: "Logiciel sur mesure",
-        hireOptWeb: "Site web",
-        hireOptOther: "Autre / conseil",
-        hireMsg: "Parlez-moi de votre projet",
-        hireMsgPh: "Ex. : J'ai une clinique et je veux que mes patients prennent rendez-vous depuis leur téléphone…",
-        hireSendEmail: "Envoyer par e-mail",
-        hireSendWa: "Envoyer par WhatsApp",
-        hireDirect: "Ou écrivez-moi directement :",
-        hireRequired: "Indiquez votre nom et parlez-moi de votre projet.",
-        hireSubject: "Nouveau projet depuis jafetbrito.com"
+        hireText: "Choisissez le moyen qui vous convient et dites-moi ce dont vous avez besoin. Je vous réponds personnellement avec une proposition claire. Sans engagement.",
+        hireEmailBtn: "Écrivez-moi un e-mail",
+        hireQrTitle: "Scannez pour enregistrer mon contact",
+        hireQrText: "Pointez l'appareil photo de votre téléphone vers le code : ma carte de contact s'ajoute à votre répertoire.",
+        hireVcf: "Télécharger le contact (.vcf)",
+        hireQrMade: "Code créé avec QR JB"
     }
 };
 
@@ -1065,10 +1023,6 @@ function setLanguage(lang, { save = true } = {}) {
         const value = data[el.dataset.i18n];
         if (value !== undefined) el.textContent = value;
     });
-    document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
-        const value = data[el.dataset.i18nPlaceholder];
-        if (value !== undefined) el.placeholder = value;
-    });
     document.querySelectorAll('[data-lang-option]').forEach(b => {
         b.setAttribute('aria-checked', String(b.dataset.langOption === lang));
     });
@@ -1133,45 +1087,6 @@ function initPromo() {
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !box.hidden) dismiss(); });
 }
 
-// ---- CONTRÁTAME: arma el mensaje y lo abre en el correo o en WhatsApp ----
-const CONTACT = {
-    email: 'jafetbrito@rubicsdigitalsolutions.ca',
-    whatsapp: '' // PENDIENTE: número en formato internacional sin "+" ni espacios, p. ej. '5215512345678'
-};
-
-function initHireForm() {
-    const form = document.getElementById('hire-form');
-    if (!form) return;
-    const waButton = form.querySelector('[data-send="whatsapp"]');
-    if (waButton) waButton.hidden = !CONTACT.whatsapp;
-    const error = form.querySelector('.hire-error');
-
-    form.addEventListener('submit', (e) => {
-        e.preventDefault();
-        const data = texts[currentLang];
-        const name = form.elements.name.value.trim();
-        const contact = form.elements.contact.value.trim();
-        const message = form.elements.message.value.trim();
-        const type = form.elements.type.options[form.elements.type.selectedIndex].text;
-
-        if (!name || !message) {
-            error.textContent = data.hireRequired;
-            error.hidden = false;
-            return;
-        }
-        error.hidden = true;
-
-        const body = `${message}\n\n— ${name}${contact ? '\n' + contact : ''}\n${type}`;
-        if (e.submitter && e.submitter.dataset.send === 'whatsapp' && CONTACT.whatsapp) {
-            const text = `${data.hireSubject}\n\n${body}`;
-            window.open(`https://wa.me/${CONTACT.whatsapp}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
-        } else {
-            const subject = `${data.hireSubject} — ${type}`;
-            window.location.href = `mailto:${CONTACT.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-        }
-    });
-}
-
 // ---- CAROUSELS ----
 function initCarousels() {
     document.querySelectorAll('.carousel-track').forEach(track => {
@@ -1208,7 +1123,6 @@ document.addEventListener('DOMContentLoaded', () => {
     initMagnetic();
     initCarousels();
     initNav();
-    initHireForm();
     initPromo();
     typeTexts();
 });

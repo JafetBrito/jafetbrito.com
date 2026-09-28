@@ -500,18 +500,6 @@ html.light .project-link { color: var(--accent-strong); }
 
 html.light .project-small { background: rgba(255, 255, 255, 0.95); border-color: rgba(0, 0, 0, 0.07); }
 
-.lab-item {
-    display: flex;
-    gap: 12px;
-    align-items: flex-start;
-    padding: 14px 16px;
-    border-radius: 14px;
-    background: var(--surface);
-    border: 1px dashed var(--border);
-}
-
-html.light .lab-item { background: rgba(255, 255, 255, 0.85); border-color: rgba(15, 23, 42, 0.15); }
-
 /* =============================================
    YOUTUBE
    ============================================= */
@@ -649,12 +637,6 @@ html.light .topnav-link { color: #334155; }
 html.light .topnav-link:hover { color: #0f172a; background: rgba(15, 23, 42, 0.06); }
 html.light .topnav-link.is-active { color: #fff; background: #0e7490; }
 
-@media (max-width: 640px) {
-    .topnav { gap: 6px; padding: 6px; }
-    .topnav-brand { display: none; }
-    .topnav-link { padding: 6px 10px; font-size: 12px; }
-    .topnav .glass-btn { padding: 6px 10px; }
-}
 
 /* =============================================
    PERFILES: cada tarjeta imita la tarjeta de su plataforma
@@ -798,11 +780,6 @@ html.light .topnav-link.is-active { color: #fff; background: #0e7490; }
 .pf-ig-private { display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 10px; font-size: 12px; opacity: 0.75; }
 .pf-ig .pf-btn { background: linear-gradient(45deg, #F58529, #DD2A7B 50%, #8134AF); color: #fff; }
 
-/* Laboratorio: elementos con enlace */
-.lab-link { text-decoration: none; transition: border-color 0.2s ease, transform 0.2s ease; }
-.lab-link:hover { border-color: var(--cyan); transform: translateY(-2px); }
-.lab-arrow { color: var(--cyan); font-size: 12px; }
-html.light .lab-arrow { color: #0e7490; }
 
 .social-btn[data-pending] { opacity: 0.45; }
 
@@ -1023,10 +1000,10 @@ html.light .carousel-btn:hover:not(:disabled) { border-color: #0e7490; backgroun
 
 .carousel-track > .project-feature { width: min(86%, 400px); }
 .carousel-track > .project-small { width: min(75%, 270px); }
-.carousel-track > .lab-item { width: min(80%, 300px); }
 .carousel-track > .service-card { width: min(86%, 400px); }
 .carousel-track > .blog-post { width: min(80%, 300px); }
 .carousel-track > .yt-card { width: min(88%, 440px); }
+@media (min-width: 768px) { .carousel-track > .yt-card { width: calc((100% - 16px) / 2); } }
 .carousel-track > .pf-card { width: min(78%, 280px); }
 
 /* Encabezado de sección grande con flechas (Servicios, Blog) */
@@ -1108,7 +1085,6 @@ html.light .yt-card {
     border-color: rgba(15, 23, 42, 0.08);
     box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 10px 28px rgba(15, 23, 42, 0.07);
 }
-html.light .lab-item { background: #fff; }
 html.light footer .text-white\/20 { color: #64748b; }
 
 /* =============================================
@@ -1387,4 +1363,86 @@ html.oliver .promo { background: #170e07; }
     .promo-text { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
     .promo-actions { margin-top: 10px; }
     .promo-x { background: rgba(127, 127, 127, 0.25); color: inherit; }
+}
+
+/* =============================================
+   MENÚ HAMBURGUESA (se activa solo si los enlaces no caben)
+   ============================================= */
+.topnav-burger { display: none; }
+.topnav-burger .burger-close { display: none; }
+.topnav.is-open .topnav-burger .burger-open { display: none; }
+.topnav.is-open .topnav-burger .burger-close { display: inline; }
+
+.topnav.is-compact { justify-content: space-between; }
+.topnav.is-compact .topnav-links { display: none; }
+.topnav.is-compact .topnav-burger { display: inline-flex; }
+
+.topnav.is-compact.is-open .topnav-links {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    right: 0;
+    padding: 8px;
+    border-radius: 20px;
+    overflow: visible;
+    background: #111418;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.5);
+}
+
+html.light .topnav.is-compact.is-open .topnav-links { background: #fff; border-color: rgba(15, 23, 42, 0.1); box-shadow: 0 18px 40px rgba(15, 23, 42, 0.14); }
+html.oliver .topnav.is-compact.is-open .topnav-links { background: #1a1009; border-color: rgba(255, 176, 102, 0.18); }
+
+.topnav.is-compact .topnav-link { padding: 12px 16px; font-size: 15px; border-radius: 14px; }
+
+/* =============================================
+   YOUTUBE: contenido alineado entre tarjetas
+   ============================================= */
+.yt-card { display: flex; flex-direction: column; }
+.yt-body { display: flex; flex-direction: column; flex: 1; padding: 0 20px 24px; }
+@media (min-width: 768px) { .yt-body { padding: 0 28px 28px; } }
+.yt-foot { margin-top: auto; padding-top: 18px; }
+.yt-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+
+/* =============================================
+   HOJAS DE VIDA
+   ============================================= */
+.cv-card {
+    display: flex;
+    flex-direction: column;
+    padding: 22px;
+    border-radius: 18px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--accent);
+}
+
+html.light .cv-card { background: #fff; border-color: rgba(15, 23, 42, 0.08); border-top-color: var(--accent-strong); box-shadow: 0 10px 28px rgba(15, 23, 42, 0.07); }
+
+/* =============================================
+   ESTADO DEL SISTEMA Y FOOTER
+   ============================================= */
+#status-content::after {
+    content: '▋';
+    margin-left: 2px;
+    color: var(--cyan);
+    animation: status-blink 1s steps(1) infinite;
+}
+
+@keyframes status-blink { 50% { opacity: 0; } }
+
+.footer-link { color: var(--cyan); text-decoration: none; }
+.footer-link:hover { text-decoration: underline; }
+html.light .footer-link { color: #0e7490; }
+
+/* =============================================
+   PANTALLAS ANGOSTAS
+   ============================================= */
+@media (max-width: 420px) {
+    .lang-chip > span[data-i18n] { display: none; }
+    .social-btn { width: 42px; height: 42px; }
+    .social-btn svg { width: 18px; height: 18px; }
 }

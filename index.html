@@ -92,7 +92,7 @@
         }
     </script>
 
-    <link rel="stylesheet" href="styles.css?v=2026-09-28g">
+    <link rel="stylesheet" href="styles.css?v=2026-09-28j">
 </head>
 <body class="min-h-screen font-sans overflow-x-hidden">
 
@@ -117,7 +117,7 @@
     </div>
 
     <!-- Main Content -->
-    <div class="max-w-4xl mx-auto px-4 pt-8 pb-16 relative z-10">
+    <div class="max-w-4xl mx-auto px-4 pt-8 pb-16 relative">
 
         <!-- Navegación -->
         <nav class="topnav" aria-label="Secciones">
@@ -129,11 +129,12 @@
                 </span>
                 <span class="font-mono text-xs font-bold">JB</span>
             </a>
-            <div class="topnav-links">
+            <div class="topnav-links" id="topnav-links">
                 <a href="#servicios" class="topnav-link" data-i18n="navServices">Servicios</a>
                 <a href="#proyectos" class="topnav-link" data-i18n="navProjects">Proyectos</a>
                 <a href="#youtube" class="topnav-link" data-i18n="navYoutube">YouTube</a>
                 <a href="#perfiles" class="topnav-link" data-i18n="navProfiles">Formación</a>
+                <a href="#cv" class="topnav-link" data-i18n="navCv">CV</a>
                 <a href="#blog" class="topnav-link" data-i18n="navBlog">Blog</a>
                 <a href="#contratame" class="topnav-link" data-i18n="navContact">Contrátame</a>
             </div>
@@ -160,6 +161,9 @@
                         <button type="button" role="menuitemradio" data-theme-option="oliver" aria-checked="false"><span class="theme-swatch sw-oliver"></span><span data-i18n="themeOliver">Oliver</span> 🐱</button>
                     </div>
                 </div>
+                <button type="button" class="glass-btn nav-pill nav-pill--icon topnav-burger" aria-controls="topnav-links" aria-expanded="false" aria-label="Menú">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="burger-open" d="M4 7h16M4 12h16M4 17h16"/><path class="burger-close" d="M6 6l12 12M18 6L6 18"/></svg>
+                </button>
             </div>
         </nav>
 
@@ -599,133 +603,6 @@
                         </div>
                     </article>
                 </div>
-
-                <div class="carousel-head">
-                    <h3 class="project-group" data-i18n="groupExt">Extensiones y automatizaciones</h3>
-                    <div class="carousel-nav">
-                        <button type="button" class="carousel-btn" data-dir="-1" data-target="track-groupExt" aria-label="Anterior"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"/></svg></button>
-                        <button type="button" class="carousel-btn" data-dir="1" data-target="track-groupExt" aria-label="Siguiente"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg></button>
-                    </div>
-                </div>
-                <p class="text-sm text-white/60 -mt-1 mb-4" data-i18n="groupExtIntro">Herramientas que viven en tu navegador: te protegen, graban y trabajan por ti.</p>
-                <div class="carousel-track" id="track-groupExt">
-                    <article class="project-feature" style="--accent:#22c55e;--accent-strong:#15803d">
-                        <div class="browser-frame">
-                            <div class="browser-bar"><span></span><span></span><span></span><em>chrome-extension://sentinel</em></div>
-                            <img src="img/proyectos/ext-sentinel.webp" alt="SENTINEL Protocol" loading="lazy" width="1200" height="750">
-                        </div>
-                        <div class="p-5 md:p-6 flex flex-col flex-1">
-                            <p class="project-kind" data-i18n="pSentinelKind">Extensión de Chrome · Ciberseguridad</p>
-                            <h3 class="text-xl font-black text-white mt-1">SENTINEL Protocol</h3>
-                            <p class="text-sm text-white/60 leading-relaxed mt-2" data-i18n="pSentinelDesc">Detecta ataques de homógrafos: sitios y textos que mezclan letras cirílicas y latinas para suplantar marcas reales en ataques de phishing. Analiza el sitio actual o cualquier texto con clic derecho.</p>
-                            <div class="flex flex-wrap gap-2 mt-4"><span class="tag-chip" data-i18n="pSentinelTag1">Anti-phishing</span><span class="tag-chip" data-i18n="pSentinelTag2">Ciberseguridad</span></div>
-                        </div>
-                    </article>
-                    <article class="project-feature" style="--accent:#6d8bff;--accent-strong:#3b5bdb">
-                        <div class="browser-frame">
-                            <div class="browser-bar"><span></span><span></span><span></span><em>chrome-extension://rubics-capture</em></div>
-                            <img src="img/proyectos/ext-rubics-capture.webp" alt="Rubics Capture" loading="lazy" width="1200" height="750">
-                        </div>
-                        <div class="p-5 md:p-6 flex flex-col flex-1">
-                            <p class="project-kind" data-i18n="pCaptureKind">Extensión de Chrome · Productividad</p>
-                            <h3 class="text-xl font-black text-white mt-1">Rubics Capture</h3>
-                            <p class="text-sm text-white/60 leading-relaxed mt-2" data-i18n="pCaptureDesc">Grabación de pantalla profesional con micrófono y audio del sistema, y capturas por zona, parte visible o página completa. Exporta a video, PDF y Markdown.</p>
-                            <div class="flex flex-wrap gap-2 mt-4"><span class="tag-chip" data-i18n="pCaptureTag1">Video</span><span class="tag-chip" data-i18n="pCaptureTag2">PDF</span><span class="tag-chip" data-i18n="pCaptureTag3">Markdown</span></div>
-                        </div>
-                    </article>
-                    <article class="project-feature" style="--accent:#3b9aff;--accent-strong:#1d4ed8">
-                        <div class="browser-frame">
-                            <div class="browser-bar"><span></span><span></span><span></span><em>chrome-extension://fb-lead-hunter</em></div>
-                            <img src="img/proyectos/ext-fb-lead-hunter.webp" alt="FB Lead Hunter" loading="lazy" width="1200" height="750">
-                        </div>
-                        <div class="p-5 md:p-6 flex flex-col flex-1">
-                            <p class="project-kind" data-i18n="pLeadsKind">Extensión de Chrome · Ventas</p>
-                            <h3 class="text-xl font-black text-white mt-1">FB Lead Hunter</h3>
-                            <p class="text-sm text-white/60 leading-relaxed mt-2" data-i18n="pLeadsDesc">Encuentra posibles clientes en Facebook: revisa tu feed buscando frases como «necesito ayuda» o «me recomiendan», guarda las coincidencias y las exporta a CSV.</p>
-                            <div class="flex flex-wrap gap-2 mt-4"><span class="tag-chip" data-i18n="pLeadsTag1">Prospección</span><span class="tag-chip" data-i18n="pLeadsTag2">Automatización</span><span class="tag-chip" data-i18n="pLeadsTag3">CSV</span></div>
-                        </div>
-                    </article>
-                </div>
-
-                <div class="carousel-head">
-                    <h3 class="project-group" data-i18n="groupLab">Laboratorio: más proyectos</h3>
-                    <div class="carousel-nav">
-                        <button type="button" class="carousel-btn" data-dir="-1" data-target="track-groupLab" aria-label="Anterior"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"/></svg></button>
-                        <button type="button" class="carousel-btn" data-dir="1" data-target="track-groupLab" aria-label="Siguiente"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg></button>
-                    </div>
-                </div>
-                <div class="carousel-track" id="track-groupLab">
-                    <a href="https://sunny-gnome-d0b04f.netlify.app" target="_blank" rel="noopener noreferrer" class="lab-item lab-link">
-                        <span class="text-xl" aria-hidden="true">🩺</span>
-                        <div>
-                            <h4 class="font-bold text-sm text-white">Perfil Médico <span class="lab-arrow">↗</span></h4>
-                            <p class="text-xs text-white/50 leading-relaxed" data-i18n="labMedico">Tarjeta digital para una médica: citas, ubicación, testimonios y contacto.</p>
-                        </div>
-                    </a>
-                    <a href="https://melodic-begonia-866132.netlify.app" target="_blank" rel="noopener noreferrer" class="lab-item lab-link">
-                        <span class="text-xl" aria-hidden="true">🚚</span>
-                        <div>
-                            <h4 class="font-bold text-sm text-white">Mudanzas MX <span class="lab-arrow">↗</span></h4>
-                            <p class="text-xs text-white/50 leading-relaxed" data-i18n="labMudanzas">Tarjeta interactiva con cotizador de mudanzas en vivo.</p>
-                        </div>
-                    </a>
-                    <a href="https://fanciful-narwhal-972fc0.netlify.app" target="_blank" rel="noopener noreferrer" class="lab-item lab-link">
-                        <span class="text-xl" aria-hidden="true">🔧</span>
-                        <div>
-                            <h4 class="font-bold text-sm text-white">ProTech Timmins <span class="lab-arrow">↗</span></h4>
-                            <p class="text-xs text-white/50 leading-relaxed" data-i18n="labProtech">Sitio bilingüe para un mecánico y constructor en Timmins, Ontario.</p>
-                        </div>
-                    </a>
-                    <div class="lab-item">
-                        <span class="text-xl" aria-hidden="true">🎮</span>
-                        <div>
-                            <h4 class="font-bold text-sm text-white">Cat Chronicles: Hacking Adventure</h4>
-                            <p class="text-xs text-white/50 leading-relaxed" data-i18n="labCat">Videojuego web de aventura y hacking.</p>
-                        </div>
-                    </div>
-                    <div class="lab-item">
-                        <span class="text-xl" aria-hidden="true">🤖</span>
-                        <div>
-                            <h4 class="font-bold text-sm text-white">Automatron</h4>
-                            <p class="text-xs text-white/50 leading-relaxed" data-i18n="labAutomatron">App de escritorio en Python para automatizar navegadores y sus perfiles.</p>
-                        </div>
-                    </div>
-                    <div class="lab-item">
-                        <span class="text-xl" aria-hidden="true">🃏</span>
-                        <div>
-                            <h4 class="font-bold text-sm text-white">Bot de Telegram: Magic</h4>
-                            <p class="text-xs text-white/50 leading-relaxed" data-i18n="labMtg">Bot de Telegram sobre Magic: The Gathering.</p>
-                        </div>
-                    </div>
-                    <div class="lab-item">
-                        <span class="text-xl" aria-hidden="true">📡</span>
-                        <div>
-                            <h4 class="font-bold text-sm text-white">Simulador de Nmap</h4>
-                            <p class="text-xs text-white/50 leading-relaxed" data-i18n="labNmap">Simulador educativo de escaneo de redes en Python.</p>
-                        </div>
-                    </div>
-                    <div class="lab-item">
-                        <span class="text-xl" aria-hidden="true">🧩</span>
-                        <div>
-                            <h4 class="font-bold text-sm text-white">HashMalware</h4>
-                            <p class="text-xs text-white/50 leading-relaxed" data-i18n="labHash">Plugin de WordPress.</p>
-                        </div>
-                    </div>
-                    <div class="lab-item">
-                        <span class="text-xl" aria-hidden="true">🛒</span>
-                        <div>
-                            <h4 class="font-bold text-sm text-white">Cybercadito</h4>
-                            <p class="text-xs text-white/50 leading-relaxed" data-i18n="labCyber">Tienda en línea con catálogo de productos.</p>
-                        </div>
-                    </div>
-                    <div class="lab-item">
-                        <span class="text-xl" aria-hidden="true">🐱</span>
-                        <div>
-                            <h4 class="font-bold text-sm text-white">Oliver.cat</h4>
-                            <p class="text-xs text-white/50 leading-relaxed" data-i18n="labOliver">Sitio de Oliver, el gato naranja.</p>
-                        </div>
-                    </div>
-                </div>
             </section>
 
             <!-- Por qué trabajar conmigo -->
@@ -780,29 +657,33 @@
                 <div class="carousel-track" id="track-youtube">
                     <article class="yt-card">
                         <div class="yt-banner" aria-hidden="true"></div>
-                        <div class="px-5 md:px-6 pb-6">
+                        <div class="yt-body">
                             <img src="img/youtube/ingenieria-de-la-realidad.webp" alt="Ingeniería de la Realidad" width="240" height="240" loading="lazy" class="yt-avatar">
                             <h3 class="text-xl font-black text-white mt-3">Ingeniería de la Realidad</h3>
                             <p class="text-xs font-mono text-white/50 mt-1">@IngenieríadelaRealidadHE · Hacking Ético</p>
                             <p class="text-sm text-white/60 leading-relaxed mt-3" data-i18n="ytIrDesc">Hacking ético explicado sin magia: documentales técnicos y laboratorios visuales sobre la historia de los lenguajes, la anatomía de los exploits más famosos y la filosofía detrás de la seguridad. Aquí entiendes el porqué del fallo, no solo el cómo.</p>
-                            <div class="flex flex-wrap gap-2 mt-4"><span class="tag-chip" data-i18n="ytIrTag1">Hacking ético</span><span class="tag-chip" data-i18n="ytIrTag2">Ciberseguridad</span><span class="tag-chip" data-i18n="ytIrTag3">Ingeniería inversa</span><span class="tag-chip" data-i18n="ytIrTag4">Programación</span></div>
-                            <div class="flex flex-wrap gap-3 mt-5">
+                            <div class="yt-foot">
+                                <div class="flex flex-wrap gap-2 mt-4"><span class="tag-chip" data-i18n="ytIrTag1">Hacking ético</span><span class="tag-chip" data-i18n="ytIrTag2">Ciberseguridad</span><span class="tag-chip" data-i18n="ytIrTag3">Ingeniería inversa</span><span class="tag-chip" data-i18n="ytIrTag4">Programación</span></div>
+                                <div class="yt-actions">
                                 <a href="https://www.youtube.com/@Ingenier%C3%ADadelaRealidadHE?sub_confirmation=1" target="_blank" rel="noopener noreferrer" class="cta-btn yt-subscribe"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg><span data-i18n="ytSubscribe">Suscribirme</span></a>
                                 <a href="https://www.youtube.com/@Ingenier%C3%ADadelaRealidadHE" target="_blank" rel="noopener noreferrer" class="cta-btn cta-secondary"><span data-i18n="ytVisit">Ver canal</span></a>
+                                </div>
                             </div>
                         </div>
                     </article>
                     <article class="yt-card">
                         <div class="yt-banner yt-banner--oa" aria-hidden="true"></div>
-                        <div class="px-5 md:px-6 pb-6">
+                        <div class="yt-body">
                             <img src="img/youtube/oliver-academy.webp" alt="Oliver Academy" width="240" height="240" loading="lazy" class="yt-avatar">
                             <h3 class="text-xl font-black text-white mt-3">Oliver Academy</h3>
                             <p class="text-xs font-mono text-white/50 mt-1">@OliverAcademy-U · Educación</p>
                             <p class="text-sm text-white/60 leading-relaxed mt-3" data-i18n="ytOaDesc">El canal de Oliver Academy, la escuela en línea donde cada curso tiene su propia mascota con IA: presentaciones, clases y novedades de la plataforma.</p>
-                            <div class="flex flex-wrap gap-2 mt-4"><span class="tag-chip" data-i18n="ytOaTag1">Educación</span><span class="tag-chip" data-i18n="ytOaTag2">IA</span><span class="tag-chip" data-i18n="ytOaTag3">Cursos</span></div>
-                            <div class="flex flex-wrap gap-3 mt-5">
+                            <div class="yt-foot">
+                                <div class="flex flex-wrap gap-2 mt-4"><span class="tag-chip" data-i18n="ytOaTag1">Educación</span><span class="tag-chip" data-i18n="ytOaTag2">IA</span><span class="tag-chip" data-i18n="ytOaTag3">Cursos</span></div>
+                                <div class="yt-actions">
                                 <a href="https://www.youtube.com/@OliverAcademy-U?sub_confirmation=1" target="_blank" rel="noopener noreferrer" class="cta-btn yt-subscribe"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg><span data-i18n="ytSubscribe">Suscribirme</span></a>
                                 <a href="https://www.youtube.com/@OliverAcademy-U" target="_blank" rel="noopener noreferrer" class="cta-btn cta-secondary"><span data-i18n="ytVisit">Ver canal</span></a>
+                                </div>
                             </div>
                         </div>
                     </article>
@@ -877,6 +758,39 @@
                             <p class="pf-ig-private"><svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg> <span data-i18n="pfIgPrivate">Cuenta privada · sígueme para ver mis fotos</span></p>
                             <a href="https://www.instagram.com/jafetbrito/" target="_blank" rel="noopener noreferrer" class="pf-btn"><span data-i18n="pfIgBtn">Seguir</span></a>
                         </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Hojas de vida (páginas aparte) -->
+            <section id="cv" class="reveal scroll-mt-24" aria-labelledby="sec-cv-title">
+                <h2 class="section-label mb-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                    <span data-i18n="cvLabel">Hoja de vida</span>
+                </h2>
+                <p class="text-2xl md:text-3xl font-black text-white leading-tight" id="sec-cv-title" data-i18n="cvHeadline">Mi hoja de vida, según lo que buscas</p>
+                <p class="mt-2 mb-6 text-white/60 leading-relaxed" data-i18n="cvIntro">Tres versiones de mi currículum, cada una enfocada en una especialidad. En español, inglés y francés.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <article class="cv-card" style="--accent:#34d399;--accent-strong:#059669">
+                        <span class="service-icon"><svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg></span>
+                        <h3 class="font-black text-lg text-white mt-4" data-i18n="cvSecTitle">Ciberseguridad</h3>
+                        <p class="text-sm text-white/60 leading-relaxed mt-1" data-i18n="cvSecDesc">Pentesting, auditorías, hacking ético y seguridad defensiva.</p>
+                        <!-- Cuando exista la página: href="/hoja-de-vida-seguridad/", quitar data-pending y cambiar el texto -->
+                        <a href="/hoja-de-vida-seguridad/" data-pending="true" class="project-link mt-auto pt-4"><span data-i18n="cvSoon">Próximamente</span></a>
+                    </article>
+                    <article class="cv-card" style="--accent:#00f3ff;--accent-strong:#0e7490">
+                        <span class="service-icon"><svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg></span>
+                        <h3 class="font-black text-lg text-white mt-4" data-i18n="cvEngTitle">Ingeniería de software</h3>
+                        <p class="text-sm text-white/60 leading-relaxed mt-1" data-i18n="cvEngDesc">Desarrollo de software, sitios web, aplicaciones y sistemas a la medida.</p>
+                        <!-- Cuando exista la página: href="/hoja-de-vida-ingenieria/", quitar data-pending y cambiar el texto -->
+                        <a href="/hoja-de-vida-ingenieria/" data-pending="true" class="project-link mt-auto pt-4"><span data-i18n="cvSoon">Próximamente</span></a>
+                    </article>
+                    <article class="cv-card" style="--accent:#d36bff;--accent-strong:#9333ea">
+                        <span class="service-icon"><svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg></span>
+                        <h3 class="font-black text-lg text-white mt-4" data-i18n="cvAiTitle">Inteligencia artificial</h3>
+                        <p class="text-sm text-white/60 leading-relaxed mt-1" data-i18n="cvAiDesc">Agentes, automatización, prompt engineering e integración de modelos de IA.</p>
+                        <!-- Cuando exista la página: href="/hoja-de-vida-ia/", quitar data-pending y cambiar el texto -->
+                        <a href="/hoja-de-vida-ia/" data-pending="true" class="project-link mt-auto pt-4"><span data-i18n="cvSoon">Próximamente</span></a>
                     </article>
                 </div>
             </section>
@@ -1010,7 +924,7 @@
 
         <!-- Footer -->
         <footer class="mt-12 text-center">
-            <p class="text-xs font-mono text-white/20">© 2026 Jafet Brito — <span class="text-cyber-cyan/40">Ingeniería de la Realidad</span></p>
+            <p class="text-xs font-mono text-white/20">© 2026 Jafet Brito · <span data-i18n="footerMade">Creado por</span> <a href="https://www.rubicsdigitalsolutions.ca" target="_blank" rel="noopener noreferrer" class="footer-link">Rubics Digital Solutions</a> 🍁</p>
         </footer>
     </div>
 
@@ -1032,6 +946,6 @@
         </div>
     </aside>
 
-    <script src="script.js?v=2026-09-28g"></script>
+    <script src="script.js?v=2026-09-28j"></script>
 </body>
 </html>

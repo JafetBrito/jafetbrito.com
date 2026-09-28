@@ -85,13 +85,6 @@ const texts = {
         ctaText: "Cuéntame tu idea, tu problema o tu duda de seguridad. Te respondo personalmente y te explico, con claridad, cómo puedo ayudarte.",
         ctaEmail: "Enviar un correo",
         ctaTelegram: "Telegram",
-        labCat: "Videojuego web de aventura y hacking.",
-        labAutomatron: "App de escritorio en Python para automatizar navegadores y sus perfiles.",
-        labMtg: "Bot de Telegram sobre Magic: The Gathering.",
-        labNmap: "Simulador educativo de escaneo de redes en Python.",
-        labHash: "Plugin de WordPress.",
-        labCyber: "Tienda en línea con catálogo de productos.",
-        labOliver: "Sitio de Oliver, el gato naranja.",
         projectsHeadline: "Trabajo real, resultados reales",
         projectsIntro: "Sitios, plataformas y herramientas que he diseñado y construido para clientes y para mis propios productos. Todos están en línea: entra y pruébalos.",
         groupClients: "Clientes y empresa",
@@ -151,7 +144,6 @@ const texts = {
         profilesLabel: "Formación y perfiles",
         profilesHeadline: "Aprendizaje continuo que puedes verificar",
         profilesIntro: "Mis cursos, mi práctica en hacking ético, mi trayectoria profesional y mi día a día, a un clic.",
-        groupLab: "Laboratorio: más proyectos",
         b1Cat: "Ciberseguridad",
         b1Title: "🗺️ Roadmap Completo de OSINT y Ciberseguridad 2026: De Intermedio a Especialista",
         b1Desc: "La guía de rutas más completa del blog: un roadmap integrado que cubre OSINT, Pentesting/Red Team y Blue Team/SOC desde nivel intermedio hasta…",
@@ -179,25 +171,6 @@ const texts = {
         navProfiles: "Formación",
         navBlog: "Blog",
         navContact: "Contrátame",
-        groupExt: "Extensiones y automatizaciones",
-        groupExtIntro: "Herramientas que viven en tu navegador: te protegen, graban y trabajan por ti.",
-        pSentinelTag1: "Anti-phishing",
-        pSentinelTag2: "Ciberseguridad",
-        pSentinelKind: "Extensión de Chrome · Ciberseguridad",
-        pSentinelDesc: "Detecta ataques de homógrafos: sitios y textos que mezclan letras cirílicas y latinas para suplantar marcas reales en ataques de phishing. Analiza el sitio actual o cualquier texto con clic derecho.",
-        pCaptureTag1: "Video",
-        pCaptureTag2: "PDF",
-        pCaptureTag3: "Markdown",
-        pCaptureKind: "Extensión de Chrome · Productividad",
-        pCaptureDesc: "Grabación de pantalla profesional con micrófono y audio del sistema, y capturas por zona, parte visible o página completa. Exporta a video, PDF y Markdown.",
-        pLeadsTag1: "Prospección",
-        pLeadsTag2: "Automatización",
-        pLeadsTag3: "CSV",
-        pLeadsKind: "Extensión de Chrome · Ventas",
-        pLeadsDesc: "Encuentra posibles clientes en Facebook: revisa tu feed buscando frases como «necesito ayuda» o «me recomiendan», guarda las coincidencias y las exporta a CSV.",
-        labMedico: "Tarjeta digital para una médica: citas, ubicación, testimonios y contacto.",
-        labMudanzas: "Tarjeta interactiva con cotizador de mudanzas en vivo.",
-        labProtech: "Sitio bilingüe para un mecánico y constructor en Timmins, Ontario.",
         pfLiHeadline: "Especialista en Ciberseguridad e Ingeniero de Software",
         pfLiBtn: "+ Conectar",
         pfPlStat: "cursos aprobados",
@@ -242,7 +215,21 @@ const texts = {
         hireQrTitle: "Escanea y guarda mi contacto",
         hireQrText: "Apunta la cámara de tu celular al código y mi tarjeta de contacto se agrega a tu agenda.",
         hireVcf: "Descargar contacto (.vcf)",
-        hireQrMade: "Código creado con QR JB"
+        hireQrMade: "Código creado con QR JB",
+        navCv: "CV",
+        navMenu: "Menú",
+        cvLabel: "Hoja de vida",
+        cvHeadline: "Mi hoja de vida, según lo que buscas",
+        cvIntro: "Tres versiones de mi currículum, cada una enfocada en una especialidad. En español, inglés y francés.",
+        cvSecTitle: "Ciberseguridad",
+        cvSecDesc: "Pentesting, auditorías, hacking ético y seguridad defensiva.",
+        cvEngTitle: "Ingeniería de software",
+        cvEngDesc: "Desarrollo de software, sitios web, aplicaciones y sistemas a la medida.",
+        cvAiTitle: "Inteligencia artificial",
+        cvAiDesc: "Agentes, automatización, prompt engineering e integración de modelos de IA.",
+        cvSoon: "Próximamente",
+        footerMade: "Creado por",
+        statusLines: ["System Status: Óptimo. Encriptación de la realidad activa. 🛡️", "Escaneando vulnerabilidades… 0 amenazas encontradas ✅", "Compilando ideas en código… 100% ✔", "Oliver 🐱 revisando el firewall… todo en orden.", "Entrenando modelos de IA con café ☕…", "Conexión cifrada establecida 🔐 Bienvenido."]
     },
     en: {
         label: 'ES',
@@ -323,13 +310,6 @@ const texts = {
         ctaText: "Tell me about your idea, your problem or your security concern. I'll reply personally and explain clearly how I can help.",
         ctaEmail: "Send an email",
         ctaTelegram: "Telegram",
-        labCat: "Web adventure and hacking game.",
-        labAutomatron: "Python desktop app to automate browsers and their profiles.",
-        labMtg: "Telegram bot about Magic: The Gathering.",
-        labNmap: "Educational network scanning simulator in Python.",
-        labHash: "WordPress plugin.",
-        labCyber: "Online store with a product catalog.",
-        labOliver: "Site for Oliver, the orange cat.",
         projectsHeadline: "Real work, real results",
         projectsIntro: "Websites, platforms and tools I've designed and built for clients and for my own products. They're all live: go ahead and try them.",
         groupClients: "Clients & company",
@@ -389,7 +369,6 @@ const texts = {
         profilesLabel: "Learning & profiles",
         profilesHeadline: "Continuous learning you can verify",
         profilesIntro: "My courses, my ethical hacking practice, my professional background and my daily life, one click away.",
-        groupLab: "Lab: more projects",
         b1Cat: "Cybersecurity",
         b1Title: "🗺️ Complete OSINT & Cybersecurity Roadmap 2026: From Intermediate to Specialist",
         b1Desc: "The blog's most complete route guide: an integrated roadmap covering OSINT, Pentesting/Red Team, and Blue Team/SOC from intermediate level to…",
@@ -417,25 +396,6 @@ const texts = {
         navProfiles: "Learning",
         navBlog: "Blog",
         navContact: "Hire me",
-        groupExt: "Extensions & automations",
-        groupExtIntro: "Tools that live in your browser: they protect you, record and work for you.",
-        pSentinelTag1: "Anti-phishing",
-        pSentinelTag2: "Cybersecurity",
-        pSentinelKind: "Chrome extension · Cybersecurity",
-        pSentinelDesc: "Detects homograph attacks: sites and text that mix Cyrillic and Latin letters to impersonate real brands in phishing attacks. It scans the current site or any text with a right click.",
-        pCaptureTag1: "Video",
-        pCaptureTag2: "PDF",
-        pCaptureTag3: "Markdown",
-        pCaptureKind: "Chrome extension · Productivity",
-        pCaptureDesc: "Professional screen recording with microphone and system audio, plus screenshots of an area, the visible part or the full page. Exports to video, PDF and Markdown.",
-        pLeadsTag1: "Lead generation",
-        pLeadsTag2: "Automation",
-        pLeadsTag3: "CSV",
-        pLeadsKind: "Chrome extension · Sales",
-        pLeadsDesc: "Finds potential clients on Facebook: it scans your feed for phrases like “need help” or “can anyone recommend”, saves the matches and exports them to CSV.",
-        labMedico: "Digital card for a doctor: appointments, location, testimonials and contact.",
-        labMudanzas: "Interactive card with a live moving-quote calculator.",
-        labProtech: "Bilingual site for a mechanic and builder in Timmins, Ontario.",
         pfLiHeadline: "Cybersecurity Specialist & Software Engineer",
         pfLiBtn: "+ Connect",
         pfPlStat: "courses completed",
@@ -480,7 +440,21 @@ const texts = {
         hireQrTitle: "Scan to save my contact",
         hireQrText: "Point your phone camera at the code and my contact card goes straight into your address book.",
         hireVcf: "Download contact (.vcf)",
-        hireQrMade: "Code made with QR JB"
+        hireQrMade: "Code made with QR JB",
+        navCv: "Resume",
+        navMenu: "Menu",
+        cvLabel: "Resume",
+        cvHeadline: "My resume, tailored to what you need",
+        cvIntro: "Three versions of my resume, each focused on one specialty. In Spanish, English and French.",
+        cvSecTitle: "Cybersecurity",
+        cvSecDesc: "Pentesting, audits, ethical hacking and defensive security.",
+        cvEngTitle: "Software engineering",
+        cvEngDesc: "Software development, websites, apps and custom systems.",
+        cvAiTitle: "Artificial intelligence",
+        cvAiDesc: "Agents, automation, prompt engineering and AI model integration.",
+        cvSoon: "Coming soon",
+        footerMade: "Created by",
+        statusLines: ["System Status: Optimal. Reality encryption active. 🛡️", "Scanning for vulnerabilities… 0 threats found ✅", "Compiling ideas into code… 100% ✔", "Oliver 🐱 checking the firewall… all clear.", "Training AI models with coffee ☕…", "Encrypted connection established 🔐 Welcome."]
     },
     fr: {
         label: "FR",
@@ -561,13 +535,6 @@ const texts = {
         ctaText: "Parlez-moi de votre idée, de votre problème ou de votre question de sécurité. Je vous réponds personnellement et vous explique clairement comment je peux vous aider.",
         ctaEmail: "Envoyer un e-mail",
         ctaTelegram: "Telegram",
-        labCat: "Jeu web d'aventure et de hacking.",
-        labAutomatron: "Application de bureau en Python pour automatiser les navigateurs et leurs profils.",
-        labMtg: "Bot Telegram sur Magic: The Gathering.",
-        labNmap: "Simulateur pédagogique de scan réseau en Python.",
-        labHash: "Extension WordPress.",
-        labCyber: "Boutique en ligne avec catalogue de produits.",
-        labOliver: "Site d'Oliver, le chat roux.",
         projectsHeadline: "Du vrai travail, de vrais résultats",
         projectsIntro: "Sites, plateformes et outils que j'ai conçus et développés pour des clients et pour mes propres produits. Ils sont tous en ligne : allez-y, essayez-les.",
         groupClients: "Clients et entreprise",
@@ -627,7 +594,6 @@ const texts = {
         profilesLabel: "Formation et profils",
         profilesHeadline: "Un apprentissage continu que vous pouvez vérifier",
         profilesIntro: "Mes cours, ma pratique du hacking éthique, mon parcours professionnel et mon quotidien, en un clic.",
-        groupLab: "Laboratoire : plus de projets",
         b1Cat: "Cybersécurité",
         b1Title: "🗺️ Feuille de route complète OSINT et cybersécurité 2026 : de l'intermédiaire au spécialiste",
         b1Desc: "Le guide de parcours le plus complet du blog : une feuille de route intégrée couvrant l'OSINT, le pentesting/Red Team et la Blue Team/SOC, du niveau intermédiaire…",
@@ -655,25 +621,6 @@ const texts = {
         navProfiles: "Formation",
         navBlog: "Blog",
         navContact: "Engagez-moi",
-        groupExt: "Extensions et automatisations",
-        groupExtIntro: "Des outils qui vivent dans votre navigateur : ils vous protègent, enregistrent et travaillent pour vous.",
-        pSentinelTag1: "Anti-phishing",
-        pSentinelTag2: "Cybersécurité",
-        pSentinelKind: "Extension Chrome · Cybersécurité",
-        pSentinelDesc: "Détecte les attaques par homographes : des sites et des textes qui mélangent lettres cyrilliques et latines pour usurper de vraies marques lors d'attaques de phishing. Analyse le site actuel ou n'importe quel texte d'un clic droit.",
-        pCaptureTag1: "Vidéo",
-        pCaptureTag2: "PDF",
-        pCaptureTag3: "Markdown",
-        pCaptureKind: "Extension Chrome · Productivité",
-        pCaptureDesc: "Enregistrement d'écran professionnel avec micro et son du système, plus captures d'une zone, de la partie visible ou de la page entière. Export en vidéo, PDF et Markdown.",
-        pLeadsTag1: "Prospection",
-        pLeadsTag2: "Automatisation",
-        pLeadsTag3: "CSV",
-        pLeadsKind: "Extension Chrome · Ventes",
-        pLeadsDesc: "Trouve des clients potentiels sur Facebook : parcourt votre fil à la recherche de phrases comme « besoin d'aide » ou « qui me recommande », enregistre les résultats et les exporte en CSV.",
-        labMedico: "Carte numérique pour une médecin : rendez-vous, adresse, témoignages et contact.",
-        labMudanzas: "Carte interactive avec calculateur de devis de déménagement en direct.",
-        labProtech: "Site bilingue pour un mécanicien et constructeur à Timmins, en Ontario.",
         pfLiHeadline: "Spécialiste en cybersécurité et ingénieur logiciel",
         pfLiBtn: "+ Se connecter",
         pfPlStat: "cours validés",
@@ -718,7 +665,21 @@ const texts = {
         hireQrTitle: "Scannez pour enregistrer mon contact",
         hireQrText: "Pointez l'appareil photo de votre téléphone vers le code : ma carte de contact s'ajoute à votre répertoire.",
         hireVcf: "Télécharger le contact (.vcf)",
-        hireQrMade: "Code créé avec QR JB"
+        hireQrMade: "Code créé avec QR JB",
+        navCv: "CV",
+        navMenu: "Menu",
+        cvLabel: "CV",
+        cvHeadline: "Mon CV, selon ce que vous recherchez",
+        cvIntro: "Trois versions de mon CV, chacune centrée sur une spécialité. En espagnol, anglais et français.",
+        cvSecTitle: "Cybersécurité",
+        cvSecDesc: "Pentesting, audits, hacking éthique et sécurité défensive.",
+        cvEngTitle: "Ingénierie logicielle",
+        cvEngDesc: "Développement logiciel, sites web, applications et systèmes sur mesure.",
+        cvAiTitle: "Intelligence artificielle",
+        cvAiDesc: "Agents, automatisation, prompt engineering et intégration de modèles d'IA.",
+        cvSoon: "Bientôt disponible",
+        footerMade: "Créé par",
+        statusLines: ["État du système : optimal. Chiffrement de la réalité actif. 🛡️", "Analyse des vulnérabilités… 0 menace détectée ✅", "Compilation des idées en code… 100 % ✔", "Oliver 🐱 vérifie le pare-feu… tout est en ordre.", "Entraînement des modèles d'IA au café ☕…", "Connexion chiffrée établie 🔐 Bienvenue."]
     }
 };
 
@@ -1016,7 +977,6 @@ function setLanguage(lang, { save = true } = {}) {
     document.getElementById('lang-label').textContent = lang.toUpperCase();
     document.getElementById('sec-sites').textContent = data.sites;
     document.getElementById('sec-blog').textContent = data.blog;
-    document.getElementById('status-content').textContent = data.status;
     document.getElementById('status-badge').textContent = data.badge;
     document.documentElement.lang = lang;
     document.querySelectorAll('[data-i18n]').forEach(el => {
@@ -1030,6 +990,8 @@ function setLanguage(lang, { save = true } = {}) {
     if (save) savePref('lang', lang);
     closeMenus();
     typeTexts();
+    runStatus();
+    updateNavLayout();
 }
 
 // Recorre los idiomas en orden (atajo)
@@ -1087,6 +1049,89 @@ function initPromo() {
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !box.hidden) dismiss(); });
 }
 
+// ---- NAVEGACIÓN RESPONSIVA ----
+// Si los enlaces no caben en la barra (sea cual sea el ancho del teléfono), se usa el menú hamburguesa.
+function updateNavLayout() {
+    const nav = document.querySelector('.topnav');
+    if (!nav) return;
+    const links = nav.querySelector('.topnav-links');
+    nav.classList.remove('is-compact');
+    const overflow = links.scrollWidth > links.clientWidth + 1;
+    nav.classList.toggle('is-compact', overflow);
+    if (!overflow) setNavOpen(false);
+}
+
+function setNavOpen(open) {
+    const nav = document.querySelector('.topnav');
+    const burger = nav && nav.querySelector('.topnav-burger');
+    if (!burger) return;
+    nav.classList.toggle('is-open', open);
+    burger.setAttribute('aria-expanded', String(open));
+}
+
+function initNavLayout() {
+    const nav = document.querySelector('.topnav');
+    if (!nav) return;
+    const burger = nav.querySelector('.topnav-burger');
+    burger.addEventListener('click', (e) => {
+        e.stopPropagation();
+        closeMenus();
+        setNavOpen(!nav.classList.contains('is-open'));
+    });
+    nav.querySelectorAll('.topnav-link').forEach(a => a.addEventListener('click', () => setNavOpen(false)));
+    document.addEventListener('click', (e) => { if (!e.target.closest('.topnav')) setNavOpen(false); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setNavOpen(false); });
+
+    updateNavLayout();
+    window.addEventListener('resize', updateNavLayout);
+    if (document.fonts) document.fonts.ready.then(updateNavLayout);
+}
+
+// ---- ESTADO DEL SISTEMA: frases que se escriben y se borran solas ----
+let statusTimer;
+
+function runStatus() {
+    clearTimeout(statusTimer);
+    const el = document.getElementById('status-content');
+    if (!el) return;
+    const lines = texts[currentLang].statusLines || [texts[currentLang].status];
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        el.textContent = lines[0];
+        return;
+    }
+
+    let line = 0;
+    let chars = Array.from(lines[0]); // Array.from respeta los emojis
+    let count = 0;
+    let deleting = false;
+
+    const tick = () => {
+        if (!deleting) {
+            count++;
+            el.textContent = chars.slice(0, count).join('');
+            if (count >= chars.length) {
+                deleting = true;
+                statusTimer = setTimeout(tick, 2600);
+                return;
+            }
+            statusTimer = setTimeout(tick, 40);
+        } else {
+            count--;
+            el.textContent = chars.slice(0, count).join('');
+            if (count <= 0) {
+                deleting = false;
+                line = (line + 1) % lines.length;
+                chars = Array.from(lines[line]);
+                statusTimer = setTimeout(tick, 400);
+                return;
+            }
+            statusTimer = setTimeout(tick, 16);
+        }
+    };
+    el.textContent = '';
+    tick();
+}
+
 // ---- CAROUSELS ----
 function initCarousels() {
     document.querySelectorAll('.carousel-track').forEach(track => {
@@ -1123,6 +1168,8 @@ document.addEventListener('DOMContentLoaded', () => {
     initMagnetic();
     initCarousels();
     initNav();
+    initNavLayout();
+    runStatus();
     initPromo();
     typeTexts();
 });

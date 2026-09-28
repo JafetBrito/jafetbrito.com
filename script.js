@@ -227,9 +227,10 @@ const texts = {
         cvEngDesc: "Desarrollo de software, sitios web, aplicaciones y sistemas a la medida.",
         cvAiTitle: "Inteligencia artificial",
         cvAiDesc: "Agentes, automatización, prompt engineering e integración de modelos de IA.",
-        cvSoon: "Próximamente",
         footerMade: "Creado por",
-        statusLines: ["System Status: Óptimo. Encriptación de la realidad activa. 🛡️", "Escaneando vulnerabilidades… 0 amenazas encontradas ✅", "Compilando ideas en código… 100% ✔", "Oliver 🐱 revisando el firewall… todo en orden.", "Entrenando modelos de IA con café ☕…", "Conexión cifrada establecida 🔐 Bienvenido."]
+        statusLines: ["System Status: Óptimo. Encriptación de la realidad activa. 🛡️", "Escaneando vulnerabilidades… 0 amenazas encontradas ✅", "Compilando ideas en código… 100% ✔", "Oliver 🐱 revisando el firewall… todo en orden.", "Entrenando modelos de IA con café ☕…", "Conexión cifrada establecida 🔐 Bienvenido."],
+        cvView: "Ver hoja de vida",
+        blogAll: "Ver todo el blog en jafetbrito.blog"
     },
     en: {
         label: 'ES',
@@ -452,9 +453,10 @@ const texts = {
         cvEngDesc: "Software development, websites, apps and custom systems.",
         cvAiTitle: "Artificial intelligence",
         cvAiDesc: "Agents, automation, prompt engineering and AI model integration.",
-        cvSoon: "Coming soon",
         footerMade: "Created by",
-        statusLines: ["System Status: Optimal. Reality encryption active. 🛡️", "Scanning for vulnerabilities… 0 threats found ✅", "Compiling ideas into code… 100% ✔", "Oliver 🐱 checking the firewall… all clear.", "Training AI models with coffee ☕…", "Encrypted connection established 🔐 Welcome."]
+        statusLines: ["System Status: Optimal. Reality encryption active. 🛡️", "Scanning for vulnerabilities… 0 threats found ✅", "Compiling ideas into code… 100% ✔", "Oliver 🐱 checking the firewall… all clear.", "Training AI models with coffee ☕…", "Encrypted connection established 🔐 Welcome."],
+        cvView: "View resume",
+        blogAll: "See the full blog at jafetbrito.blog"
     },
     fr: {
         label: "FR",
@@ -677,9 +679,10 @@ const texts = {
         cvEngDesc: "Développement logiciel, sites web, applications et systèmes sur mesure.",
         cvAiTitle: "Intelligence artificielle",
         cvAiDesc: "Agents, automatisation, prompt engineering et intégration de modèles d'IA.",
-        cvSoon: "Bientôt disponible",
         footerMade: "Créé par",
-        statusLines: ["État du système : optimal. Chiffrement de la réalité actif. 🛡️", "Analyse des vulnérabilités… 0 menace détectée ✅", "Compilation des idées en code… 100 % ✔", "Oliver 🐱 vérifie le pare-feu… tout est en ordre.", "Entraînement des modèles d'IA au café ☕…", "Connexion chiffrée établie 🔐 Bienvenue."]
+        statusLines: ["État du système : optimal. Chiffrement de la réalité actif. 🛡️", "Analyse des vulnérabilités… 0 menace détectée ✅", "Compilation des idées en code… 100 % ✔", "Oliver 🐱 vérifie le pare-feu… tout est en ordre.", "Entraînement des modèles d'IA au café ☕…", "Connexion chiffrée établie 🔐 Bienvenue."],
+        cvView: "Voir le CV",
+        blogAll: "Voir tout le blog sur jafetbrito.blog"
     }
 };
 

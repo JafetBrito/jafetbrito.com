@@ -13,7 +13,7 @@ OUT = ROOT.parent / "jafetbrito.com-public_html.zip"
 
 # Archivos y carpetas que se publican
 FILES = ["index.html", "styles.css", "script.js", "perfil.png", "portada.png", "jafet-brito.vcf",
-         "ads.txt", "robots.txt", "sitemap.xml"]
+         "ads.txt", "robots.txt", "sitemap.xml", ".htaccess"]
 DIRS = ["assets", "img", "en", "es", "fr", "cv", "cv-security", "cv-engineering", "cv-ai", "cv-seguridad",
         "cv-ingenieria", "cv-ia", "hoja-de-vida-seguridad", "hoja-de-vida-ingenieria", "hoja-de-vida-ia",
         "posts", "book", "privacy"]
@@ -52,6 +52,12 @@ def main():
         for p in files:
             z.write(p, p.relative_to(ROOT).as_posix())
     print(f"Listo: {OUT} ({len(files)} archivos, {OUT.stat().st_size / 1e6:.1f} MB), sin enlaces rotos")
+    # Guardián: va en una carpeta aparte, al lado de public_html (ver tools/server-guard/LEEME.txt)
+    guard = ROOT.parent / "jafetbrito.com-guardian.zip"
+    with zipfile.ZipFile(guard, "w", zipfile.ZIP_DEFLATED) as z:
+        for name in ("guard.php", "LEEME.txt"):
+            z.write(ROOT / "tools" / "server-guard" / name, "guard/" + name)
+    print(f"Listo: {guard}")
 
 
 if __name__ == "__main__":

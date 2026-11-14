@@ -258,6 +258,7 @@ const texts = {
         postsHeadline: "Mis publicaciones",
         postsAll: "Ver todas las publicaciones",
         linkCopied: "¡Enlace copiado!",
+        appsHeadline: "Apps que he creado",
         footerPrivacy: "Política de privacidad",
         groupApps: "Apps para celular, Windows y navegador",
         pReadPost: "Leer la publicación",
@@ -525,6 +526,7 @@ const texts = {
         postsHeadline: "Latest posts",
         postsAll: "See all posts",
         linkCopied: "Link copied!",
+        appsHeadline: "Apps I have built",
         footerPrivacy: "Privacy policy",
         groupApps: "Apps for mobile, Windows and browser",
         pReadPost: "Read the post",
@@ -792,6 +794,7 @@ const texts = {
         postsHeadline: "Mes publications",
         postsAll: "Voir toutes les publications",
         linkCopied: "Lien copié !",
+        appsHeadline: "Les applis que j’ai créées",
         footerPrivacy: "Politique de confidentialité",
         groupApps: "Applis mobiles, Windows et navigateur",
         pReadPost: "Lire la publication",
@@ -1079,7 +1082,7 @@ function applyTheme(theme) {
 function initTheme() {
     const saved = loadPref('theme');
     const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
-    applyTheme(THEMES.includes(saved) ? saved : (prefersLight ? 'light' : 'dark'));
+    applyTheme(THEMES.includes(saved) ? saved : 'light'); // claro por defecto hasta que el usuario elija otro
 }
 
 function setTheme(theme) {

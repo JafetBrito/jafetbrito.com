@@ -1,0 +1,23 @@
+# Revisa cada 6 horas que jafetbrito.com siga igual que el repositorio.
+# Si alguien modifica el sitio en el servidor, la revisión falla y GitHub te avisa por correo.
+# (Los workflows programados solo corren en la rama principal del repositorio.)
+name: Vigilar el sitio
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  integridad:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Comparar el sitio en línea con el repositorio
+        run: python tools/check_live.py https://jafetbrito.com

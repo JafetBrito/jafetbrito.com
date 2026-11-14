@@ -168,7 +168,7 @@ def build_main(template, texts, lang):
     esc = lambda v: html.escape(v, quote=False)
     attr = lambda v: html.escape(v, quote=True)
 
-    s = s.replace('<html lang="es" class="dark">', f'<html lang="{lang}" class="dark">', 1)
+    s = s.replace('<html lang="es" class="light"', f'<html lang="{lang}" class="light"', 1)
 
     # Textos traducibles
     def repl(m):
@@ -244,7 +244,7 @@ def build_cv(key, lang):
         for o in CV if o != key)
     desc = html.escape(CV_UI["desc"][lang].format(plain(role)), quote=True)
     return f'''<!DOCTYPE html>
-<html lang="{lang}" data-theme="dark">
+<html lang="{lang}" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -438,7 +438,7 @@ def page_shell(lang, title, desc, paths, body, og_type="website", og_image=None,
     ld = f'\n    <script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
     t, d = html.escape(title, quote=True), html.escape(desc, quote=True)
     return f'''<!DOCTYPE html>
-<html lang="{lang}" data-theme="dark">
+<html lang="{lang}" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">

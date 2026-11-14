@@ -1,7 +1,11 @@
 <!DOCTYPE html>
-<html lang="en" class="dark">
+<html lang="en" class="light" data-theme="light">
 <head>
     <meta charset="UTF-8">
+    <!-- Tema: claro por defecto; si la persona eligió otro, se aplica antes de pintar la página -->
+    <script>
+        try { var th = localStorage.getItem('theme'); if (th === 'dark' || th === 'oliver') { document.documentElement.className = th === 'oliver' ? 'dark oliver' : 'dark'; document.documentElement.dataset.theme = th; } } catch (e) {}
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jafet Brito | Cybersecurity, Artificial Intelligence &amp; Custom Software</title>
     <meta name="description" content="Jafet Brito, cybersecurity specialist and software engineer. Pentesting, artificial intelligence, process automation, custom software, apps and web development for businesses and individuals.">
@@ -100,9 +104,9 @@
         }
     </script>
 
-    <link rel="stylesheet" href="/assets/posts/posts.css?v=202611132312">
-    <link rel="stylesheet" href="/assets/chat/chat.css?v=202611132312">
-    <link rel="stylesheet" href="/styles.css?v=202611132312">
+    <link rel="stylesheet" href="/assets/posts/posts.css?v=202611140238">
+    <link rel="stylesheet" href="/assets/chat/chat.css?v=202611140238">
+    <link rel="stylesheet" href="/styles.css?v=202611140238">
 </head>
 <body class="min-h-screen font-sans overflow-x-hidden">
 
@@ -280,120 +284,6 @@
 
         <!-- SECTIONS -->
         <div class="space-y-8">
-
-            <!-- Posts: se escriben en src/posts.json y el build los pone aquí (texto en el HTML = mejor SEO) -->
-            <section id="posts" class="reveal scroll-mt-24" aria-labelledby="sec-posts-title">
-                <h2 class="section-label mb-3">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>
-                    <span data-i18n="postsLabel">Posts</span>
-                </h2>
-                <div class="carousel-head carousel-head--top">
-                    <p class="text-2xl md:text-3xl font-black text-white leading-tight" id="sec-posts-title" data-i18n="postsHeadline">Latest posts</p>
-                    <div class="carousel-nav">
-                        <button type="button" class="carousel-btn" data-dir="-1" data-target="track-posts" aria-label="Anterior"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"/></svg></button>
-                        <button type="button" class="carousel-btn" data-dir="1" data-target="track-posts" aria-label="Siguiente"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg></button>
-                    </div>
-                </div>
-                <div class="carousel-track mt-5" id="track-posts">
-                <article class="post post--card" data-category="books">
-                    <header class="post-head">
-                        <img src="/perfil.png" alt="Jafet Brito" class="post-avatar" width="44" height="44" loading="lazy">
-                        <div>
-                            <p class="post-author">Jafet Brito</p>
-                            <p class="post-meta"><a href="/posts/linux-el-pinguino-book/"><time datetime="2026-11-13">November 13, 2026</time></a> · <span title="Public"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></span></p>
-                        </div>
-                    </header>
-                    <p class="post-text">📘 My book is out! «Linux el Pingüino: Guía de Linux 2026–2027» is now on Google Play Books. 350 pages (in Spanish) that take you from your first terminal to running your own server: 20 chapters, 100+ hands-on exercises, capture-the-flag challenges and a certification guide (LPIC-1, Linux+, RHCSA). No prior experience needed. <span class="post-tag">#Linux</span> <span class="post-tag">#Book</span> <span class="post-tag">#Cybersecurity</span></p>
-                    <a href="/posts/linux-el-pinguino-book/" class="post-media post-media--cover"><img src="https://play.google.com/books/publisher/content/images/frontcover/2MYWEgAAQBAJ?fife=w480-h720" alt="Linux el Pingüino · Guía de Linux 2026–2027" loading="lazy" width="480" height="720"></a><a class="post-link" href="https://play.google.com/store/books/details?id=2MYWEgAAQBAJ" target="_blank" rel="noopener noreferrer"><span class="post-link-domain">play.google.com</span><span class="post-link-label">Get it on Google Play →</span></a>
-                    <footer class="post-actions"><a class="post-action" href="/posts/linux-el-pinguino-book/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg><span>View post</span></a><button type="button" class="post-action" data-share="https://jafetbrito.com/posts/linux-el-pinguino-book/" data-share-title="My book is out!"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a2 2 0 002 2h12a2 2 0 002-2v-7M16 6l-4-4-4 4M12 2v13"/></svg><span>Share</span></button></footer>
-                </article>
-                <article class="post post--card" data-category="apps">
-                    <header class="post-head">
-                        <img src="/perfil.png" alt="Jafet Brito" class="post-avatar" width="44" height="44" loading="lazy">
-                        <div>
-                            <p class="post-author">Jafet Brito</p>
-                            <p class="post-meta"><a href="/posts/cathash-keyboard/"><time datetime="2026-11-13">November 13, 2026</time></a> · <span title="Public"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></span></p>
-                        </div>
-                    </header>
-                    <p class="post-text">⌨️ I built CatHash, an Android keyboard that works without Internet permission: what you type stays on your phone. It includes autocorrect, AI translation that runs on the phone itself, message encryption, emojis, stickers and stylish fonts. <span class="post-tag">#Android</span> <span class="post-tag">#Privacy</span> <span class="post-tag">#AI</span></p>
-                    
-                    <footer class="post-actions"><a class="post-action" href="/posts/cathash-keyboard/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg><span>View post</span></a><button type="button" class="post-action" data-share="https://jafetbrito.com/posts/cathash-keyboard/" data-share-title="I built CatHash, an Android keyboard that works without…"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a2 2 0 002 2h12a2 2 0 002-2v-7M16 6l-4-4-4 4M12 2v13"/></svg><span>Share</span></button></footer>
-                </article>
-                <article class="post post--card" data-category="apps">
-                    <header class="post-head">
-                        <img src="/perfil.png" alt="Jafet Brito" class="post-avatar" width="44" height="44" loading="lazy">
-                        <div>
-                            <p class="post-author">Jafet Brito</p>
-                            <p class="post-meta"><a href="/posts/alejandria/"><time datetime="2026-11-13">November 13, 2026</time></a> · <span title="Public"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></span></p>
-                        </div>
-                    </header>
-                    <p class="post-text">📚 Alejandría is my private library for Windows and Android: notes, databases and chats, all encrypted and only yours. It imports what you already have in Notion, Telegram, Obsidian or Markdown, and capturing an idea is as quick as texting yourself. <span class="post-tag">#Notion</span> <span class="post-tag">#Privacy</span> <span class="post-tag">#Productivity</span></p>
-                    
-                    <footer class="post-actions"><a class="post-action" href="/posts/alejandria/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg><span>View post</span></a><button type="button" class="post-action" data-share="https://jafetbrito.com/posts/alejandria/" data-share-title="Alejandría is my private library for Windows and Android:…"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a2 2 0 002 2h12a2 2 0 002-2v-7M16 6l-4-4-4 4M12 2v13"/></svg><span>Share</span></button></footer>
-                </article>
-                <article class="post post--card" data-category="apps">
-                    <header class="post-head">
-                        <img src="/perfil.png" alt="Jafet Brito" class="post-avatar" width="44" height="44" loading="lazy">
-                        <div>
-                            <p class="post-author">Jafet Brito</p>
-                            <p class="post-meta"><a href="/posts/catvis-by-marea/"><time datetime="2026-11-13">November 13, 2026</time></a> · <span title="Public"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></span></p>
-                        </div>
-                    </header>
-                    <p class="post-text">🌊 CatVis by MAREA is a pixel-art dashboard to stop forgetting things: CatVis, an orange kitten, guides you stop by stop through your AI tools, inboxes and social networks, with subtasks, talking alarms and RPG-style progress. It syncs with Notion. <span class="post-tag">#Productivity</span> <span class="post-tag">#Notion</span> <span class="post-tag">#PixelArt</span></p>
-                    
-                    <footer class="post-actions"><a class="post-action" href="/posts/catvis-by-marea/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg><span>View post</span></a><button type="button" class="post-action" data-share="https://jafetbrito.com/posts/catvis-by-marea/" data-share-title="CatVis by MAREA is a pixel-art dashboard to stop forgetting…"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a2 2 0 002 2h12a2 2 0 002-2v-7M16 6l-4-4-4 4M12 2v13"/></svg><span>Share</span></button></footer>
-                </article>
-                <article class="post post--card" data-category="apps">
-                    <header class="post-head">
-                        <img src="/perfil.png" alt="Jafet Brito" class="post-avatar" width="44" height="44" loading="lazy">
-                        <div>
-                            <p class="post-author">Jafet Brito</p>
-                            <p class="post-meta"><a href="/posts/matrix-explorer/"><time datetime="2026-11-13">November 13, 2026</time></a> · <span title="Public"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></span></p>
-                        </div>
-                    </header>
-                    <p class="post-text">🟩 Matrix Explorer is an Android file manager that looks like Windows with a Matrix aesthetic: folder tree, thumbnails, copy and paste, and an encrypted vault for your private files. <span class="post-tag">#Android</span> <span class="post-tag">#Matrix</span> <span class="post-tag">#Security</span></p>
-                    
-                    <footer class="post-actions"><a class="post-action" href="/posts/matrix-explorer/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg><span>View post</span></a><button type="button" class="post-action" data-share="https://jafetbrito.com/posts/matrix-explorer/" data-share-title="Matrix Explorer is an Android file manager that looks like…"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a2 2 0 002 2h12a2 2 0 002-2v-7M16 6l-4-4-4 4M12 2v13"/></svg><span>Share</span></button></footer>
-                </article>
-                <article class="post post--card" data-category="apps">
-                    <header class="post-head">
-                        <img src="/perfil.png" alt="Jafet Brito" class="post-avatar" width="44" height="44" loading="lazy">
-                        <div>
-                            <p class="post-author">Jafet Brito</p>
-                            <p class="post-meta"><a href="/posts/bookcat/"><time datetime="2026-11-13">November 13, 2026</time></a> · <span title="Public"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></span></p>
-                        </div>
-                    </header>
-                    <p class="post-text">🐱 BOOKCAT is a cat-themed bookmark manager: save, organize and find your favorite links in one place, and install it like an app. <span class="post-tag">#Productivity</span> <span class="post-tag">#Cats</span></p>
-                    
-                    <footer class="post-actions"><a class="post-action" href="/posts/bookcat/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg><span>View post</span></a><button type="button" class="post-action" data-share="https://jafetbrito.com/posts/bookcat/" data-share-title="BOOKCAT is a cat-themed bookmark manager: save, organize…"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a2 2 0 002 2h12a2 2 0 002-2v-7M16 6l-4-4-4 4M12 2v13"/></svg><span>Share</span></button></footer>
-                </article>
-                <article class="post post--card" data-category="news">
-                    <header class="post-head">
-                        <img src="/perfil.png" alt="Jafet Brito" class="post-avatar" width="44" height="44" loading="lazy">
-                        <div>
-                            <p class="post-author">Jafet Brito</p>
-                            <p class="post-meta"><a href="/posts/updated-resume/"><time datetime="2026-11-13">November 13, 2026</time></a> · <span title="Public"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></span></p>
-                        </div>
-                    </header>
-                    <p class="post-text">📄 I updated my resume! You can now see my full background —10+ years in AI, full-stack development and the cloud— plus three versions by specialty: cybersecurity, engineering and AI. All of it in English, Spanish and French. <span class="post-tag">#Resume</span> <span class="post-tag">#AI</span> <span class="post-tag">#Cybersecurity</span></p>
-                    <a class="post-link" href="/cv/"><span class="post-link-domain">jafetbrito.com</span><span class="post-link-label">View my resume →</span></a>
-                    <footer class="post-actions"><a class="post-action" href="/posts/updated-resume/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg><span>View post</span></a><button type="button" class="post-action" data-share="https://jafetbrito.com/posts/updated-resume/" data-share-title="I updated my resume!"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a2 2 0 002 2h12a2 2 0 002-2v-7M16 6l-4-4-4 4M12 2v13"/></svg><span>Share</span></button></footer>
-                </article>
-                <article class="post post--card" data-category="apps">
-                    <header class="post-head">
-                        <img src="/perfil.png" alt="Jafet Brito" class="post-avatar" width="44" height="44" loading="lazy">
-                        <div>
-                            <p class="post-author">Jafet Brito</p>
-                            <p class="post-meta"><a href="/posts/cyberguardian-pro/"><time datetime="2026-11-13">November 13, 2026</time></a> · <span title="Public"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></span></p>
-                        </div>
-                    </header>
-                    <p class="post-text">🛡️ I launched CyberGuardian Pro: an assistant that walks you step by step through checking the security of your computer, phone, network, passwords and backups. Your data never leaves your device. Have you checked yours? <span class="post-tag">#Cybersecurity</span> <span class="post-tag">#Privacy</span></p>
-                    <a href="/posts/cyberguardian-pro/" class="post-media"><img src="/img/proyectos/cyberguardian.webp" alt="" loading="lazy" width="1200" height="750"></a><a class="post-link" href="https://rubicsdigitalsolutions.lovable.app/" target="_blank" rel="noopener noreferrer"><span class="post-link-domain">rubicsdigitalsolutions.lovable.app</span><span class="post-link-label">Try CyberGuardian Pro →</span></a>
-                    <footer class="post-actions"><a class="post-action" href="/posts/cyberguardian-pro/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg><span>View post</span></a><button type="button" class="post-action" data-share="https://jafetbrito.com/posts/cyberguardian-pro/" data-share-title="I launched CyberGuardian Pro: an assistant that walks you…"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a2 2 0 002 2h12a2 2 0 002-2v-7M16 6l-4-4-4 4M12 2v13"/></svg><span>Share</span></button></footer>
-                </article>
-                </div>
-                <p class="mt-4"><a href="/posts/" class="project-link" style="--accent:#00f3ff;--accent-strong:#0e7490"><span data-i18n="postsAll">See all posts</span> →</a></p>
-            </section>
 
             <!-- Servicios -->
             <section id="servicios" class="reveal scroll-mt-24" aria-labelledby="sec-services">
@@ -767,58 +657,6 @@
                         </div>
                     </article>
                 </div>
-
-                <div class="carousel-head">
-                    <h3 class="project-group" data-i18n="groupApps">Apps for mobile, Windows and browser</h3>
-                    <div class="carousel-nav">
-                        <button type="button" class="carousel-btn" data-dir="-1" data-target="track-groupApps" aria-label="Anterior"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"/></svg></button>
-                        <button type="button" class="carousel-btn" data-dir="1" data-target="track-groupApps" aria-label="Siguiente"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg></button>
-                    </div>
-                </div>
-                <div class="carousel-track" id="track-groupApps">
-                    <article class="project-feature app-card" style="--accent:#a78bfa;--accent-strong:#6d28d9">
-                        <div class="app-visual" aria-hidden="true">
-                            <span class="app-icon">⌨️</span>
-                            <span class="app-name">CatHash keyboard</span>
-                            <span class="app-platforms"><span>Android</span></span>
-                        </div>
-                        <div class="p-5 md:p-6 flex flex-col flex-1">
-                            <p class="project-kind" data-i18n="pCathashKind">App · Keyboard</p>
-                            <h3 class="text-xl font-black text-white mt-1">CatHash keyboard</h3>
-                            <p class="text-sm text-white/60 leading-relaxed mt-2" data-i18n="pCathashDesc">Android keyboard with no Internet permission: autocorrect, on-device AI translation, message encryption, emojis, stickers and stylish fonts.</p>
-                            <div class="flex flex-wrap gap-2 mt-4"><span class="tag-chip" data-i18n="pCathashTag1">Privacy</span><span class="tag-chip" data-i18n="pCathashTag2">Offline AI</span></div>
-                            <a href="/posts/cathash-keyboard/" class="project-link mt-5"><span data-i18n="pReadPost">Read the post</span><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
-                        </div>
-                    </article>
-                    <article class="project-feature app-card" style="--accent:#eab308;--accent-strong:#a16207">
-                        <div class="app-visual" aria-hidden="true">
-                            <span class="app-icon">📚</span>
-                            <span class="app-name">Alejandría</span>
-                            <span class="app-platforms"><span>Windows</span><span>Android</span></span>
-                        </div>
-                        <div class="p-5 md:p-6 flex flex-col flex-1">
-                            <p class="project-kind" data-i18n="pAlejandriaKind">App · Notes &amp; databases</p>
-                            <h3 class="text-xl font-black text-white mt-1">Alejandría</h3>
-                            <p class="text-sm text-white/60 leading-relaxed mt-2" data-i18n="pAlejandriaDesc">Private library of notes, databases and chats, all encrypted. Imports from Notion, Telegram, Obsidian and Markdown.</p>
-                            <div class="flex flex-wrap gap-2 mt-4"><span class="tag-chip" data-i18n="pAlejandriaTag1">Notion</span><span class="tag-chip" data-i18n="pAlejandriaTag2">Encryption</span></div>
-                            <a href="/posts/alejandria/" class="project-link mt-5"><span data-i18n="pReadPost">Read the post</span><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
-                        </div>
-                    </article>
-                    <article class="project-feature app-card" style="--accent:#22c55e;--accent-strong:#15803d">
-                        <div class="app-visual" aria-hidden="true">
-                            <span class="app-icon">📁</span>
-                            <span class="app-name">Matrix Explorer</span>
-                            <span class="app-platforms"><span>Android</span></span>
-                        </div>
-                        <div class="p-5 md:p-6 flex flex-col flex-1">
-                            <p class="project-kind" data-i18n="pMatrixKind">App · Files</p>
-                            <h3 class="text-xl font-black text-white mt-1">Matrix Explorer</h3>
-                            <p class="text-sm text-white/60 leading-relaxed mt-2" data-i18n="pMatrixDesc">File manager that looks like Windows with a Matrix aesthetic: folder tree, thumbnails and an encrypted vault for your private files.</p>
-                            <div class="flex flex-wrap gap-2 mt-4"><span class="tag-chip" data-i18n="pMatrixTag1">Android</span><span class="tag-chip" data-i18n="pMatrixTag2">Encrypted vault</span></div>
-                            <a href="/posts/matrix-explorer/" class="project-link mt-5"><span data-i18n="pReadPost">Read the post</span><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
-                        </div>
-                    </article>
-                </div>
             </section>
 
             <!-- Anuncio: pega aquí el ID de bloque de AdSense en data-ad-slot (después de Proyectos) -->
@@ -1143,6 +981,180 @@
                 </div>
             </section>
 
+            <!-- Posts: se escriben en src/posts.json y el build los pone aquí (texto en el HTML = mejor SEO) -->
+            <section id="posts" class="reveal scroll-mt-24" aria-labelledby="sec-posts-title">
+                <h2 class="section-label mb-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>
+                    <span data-i18n="postsLabel">Posts</span>
+                </h2>
+                <div class="carousel-head carousel-head--top">
+                    <p class="text-2xl md:text-3xl font-black text-white leading-tight" id="sec-posts-title" data-i18n="postsHeadline">Latest posts</p>
+                    <div class="carousel-nav">
+                        <button type="button" class="carousel-btn" data-dir="-1" data-target="track-posts" aria-label="Anterior"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"/></svg></button>
+                        <button type="button" class="carousel-btn" data-dir="1" data-target="track-posts" aria-label="Siguiente"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg></button>
+                    </div>
+                </div>
+                <div class="carousel-track mt-5" id="track-posts">
+                <article class="post post--card" data-category="books">
+                    <header class="post-head">
+                        <img src="/perfil.png" alt="Jafet Brito" class="post-avatar" width="44" height="44" loading="lazy">
+                        <div>
+                            <p class="post-author">Jafet Brito</p>
+                            <p class="post-meta"><a href="/posts/linux-el-pinguino-book/"><time datetime="2026-11-13">November 13, 2026</time></a> · <span title="Public"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></span></p>
+                        </div>
+                    </header>
+                    <p class="post-text">📘 My book is out! «Linux el Pingüino: Guía de Linux 2026–2027» is now on Google Play Books. 350 pages (in Spanish) that take you from your first terminal to running your own server: 20 chapters, 100+ hands-on exercises, capture-the-flag challenges and a certification guide (LPIC-1, Linux+, RHCSA). No prior experience needed. <span class="post-tag">#Linux</span> <span class="post-tag">#Book</span> <span class="post-tag">#Cybersecurity</span></p>
+                    <a href="/posts/linux-el-pinguino-book/" class="post-media post-media--cover"><img src="https://play.google.com/books/publisher/content/images/frontcover/2MYWEgAAQBAJ?fife=w480-h720" alt="Linux el Pingüino · Guía de Linux 2026–2027" loading="lazy" width="480" height="720"></a><a class="post-link" href="https://play.google.com/store/books/details?id=2MYWEgAAQBAJ" target="_blank" rel="noopener noreferrer"><span class="post-link-domain">play.google.com</span><span class="post-link-label">Get it on Google Play →</span></a>
+                    <footer class="post-actions"><a class="post-action" href="/posts/linux-el-pinguino-book/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg><span>View post</span></a><button type="button" class="post-action" data-share="https://jafetbrito.com/posts/linux-el-pinguino-book/" data-share-title="My book is out!"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a2 2 0 002 2h12a2 2 0 002-2v-7M16 6l-4-4-4 4M12 2v13"/></svg><span>Share</span></button></footer>
+                </article>
+                <article class="post post--card" data-category="apps">
+                    <header class="post-head">
+                        <img src="/perfil.png" alt="Jafet Brito" class="post-avatar" width="44" height="44" loading="lazy">
+                        <div>
+                            <p class="post-author">Jafet Brito</p>
+                            <p class="post-meta"><a href="/posts/cathash-keyboard/"><time datetime="2026-11-13">November 13, 2026</time></a> · <span title="Public"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></span></p>
+                        </div>
+                    </header>
+                    <p class="post-text">⌨️ I built CatHash, an Android keyboard that works without Internet permission: what you type stays on your phone. It includes autocorrect, AI translation that runs on the phone itself, message encryption, emojis, stickers and stylish fonts. <span class="post-tag">#Android</span> <span class="post-tag">#Privacy</span> <span class="post-tag">#AI</span></p>
+                    
+                    <footer class="post-actions"><a class="post-action" href="/posts/cathash-keyboard/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg><span>View post</span></a><button type="button" class="post-action" data-share="https://jafetbrito.com/posts/cathash-keyboard/" data-share-title="I built CatHash, an Android keyboard that works without…"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a2 2 0 002 2h12a2 2 0 002-2v-7M16 6l-4-4-4 4M12 2v13"/></svg><span>Share</span></button></footer>
+                </article>
+                <article class="post post--card" data-category="apps">
+                    <header class="post-head">
+                        <img src="/perfil.png" alt="Jafet Brito" class="post-avatar" width="44" height="44" loading="lazy">
+                        <div>
+                            <p class="post-author">Jafet Brito</p>
+                            <p class="post-meta"><a href="/posts/alejandria/"><time datetime="2026-11-13">November 13, 2026</time></a> · <span title="Public"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></span></p>
+                        </div>
+                    </header>
+                    <p class="post-text">📚 Alejandría is my private library for Windows and Android: notes, databases and chats, all encrypted and only yours. It imports what you already have in Notion, Telegram, Obsidian or Markdown, and capturing an idea is as quick as texting yourself. <span class="post-tag">#Notion</span> <span class="post-tag">#Privacy</span> <span class="post-tag">#Productivity</span></p>
+                    
+                    <footer class="post-actions"><a class="post-action" href="/posts/alejandria/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg><span>View post</span></a><button type="button" class="post-action" data-share="https://jafetbrito.com/posts/alejandria/" data-share-title="Alejandría is my private library for Windows and Android:…"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a2 2 0 002 2h12a2 2 0 002-2v-7M16 6l-4-4-4 4M12 2v13"/></svg><span>Share</span></button></footer>
+                </article>
+                <article class="post post--card" data-category="apps">
+                    <header class="post-head">
+                        <img src="/perfil.png" alt="Jafet Brito" class="post-avatar" width="44" height="44" loading="lazy">
+                        <div>
+                            <p class="post-author">Jafet Brito</p>
+                            <p class="post-meta"><a href="/posts/catvis-by-marea/"><time datetime="2026-11-13">November 13, 2026</time></a> · <span title="Public"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></span></p>
+                        </div>
+                    </header>
+                    <p class="post-text">🌊 CatVis by MAREA is a pixel-art dashboard to stop forgetting things: CatVis, an orange kitten, guides you stop by stop through your AI tools, inboxes and social networks, with subtasks, talking alarms and RPG-style progress. It syncs with Notion. <span class="post-tag">#Productivity</span> <span class="post-tag">#Notion</span> <span class="post-tag">#PixelArt</span></p>
+                    
+                    <footer class="post-actions"><a class="post-action" href="/posts/catvis-by-marea/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg><span>View post</span></a><button type="button" class="post-action" data-share="https://jafetbrito.com/posts/catvis-by-marea/" data-share-title="CatVis by MAREA is a pixel-art dashboard to stop forgetting…"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a2 2 0 002 2h12a2 2 0 002-2v-7M16 6l-4-4-4 4M12 2v13"/></svg><span>Share</span></button></footer>
+                </article>
+                <article class="post post--card" data-category="apps">
+                    <header class="post-head">
+                        <img src="/perfil.png" alt="Jafet Brito" class="post-avatar" width="44" height="44" loading="lazy">
+                        <div>
+                            <p class="post-author">Jafet Brito</p>
+                            <p class="post-meta"><a href="/posts/matrix-explorer/"><time datetime="2026-11-13">November 13, 2026</time></a> · <span title="Public"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></span></p>
+                        </div>
+                    </header>
+                    <p class="post-text">🟩 Matrix Explorer is an Android file manager that looks like Windows with a Matrix aesthetic: folder tree, thumbnails, copy and paste, and an encrypted vault for your private files. <span class="post-tag">#Android</span> <span class="post-tag">#Matrix</span> <span class="post-tag">#Security</span></p>
+                    
+                    <footer class="post-actions"><a class="post-action" href="/posts/matrix-explorer/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg><span>View post</span></a><button type="button" class="post-action" data-share="https://jafetbrito.com/posts/matrix-explorer/" data-share-title="Matrix Explorer is an Android file manager that looks like…"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a2 2 0 002 2h12a2 2 0 002-2v-7M16 6l-4-4-4 4M12 2v13"/></svg><span>Share</span></button></footer>
+                </article>
+                <article class="post post--card" data-category="apps">
+                    <header class="post-head">
+                        <img src="/perfil.png" alt="Jafet Brito" class="post-avatar" width="44" height="44" loading="lazy">
+                        <div>
+                            <p class="post-author">Jafet Brito</p>
+                            <p class="post-meta"><a href="/posts/bookcat/"><time datetime="2026-11-13">November 13, 2026</time></a> · <span title="Public"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></span></p>
+                        </div>
+                    </header>
+                    <p class="post-text">🐱 BOOKCAT is a cat-themed bookmark manager: save, organize and find your favorite links in one place, and install it like an app. <span class="post-tag">#Productivity</span> <span class="post-tag">#Cats</span></p>
+                    
+                    <footer class="post-actions"><a class="post-action" href="/posts/bookcat/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg><span>View post</span></a><button type="button" class="post-action" data-share="https://jafetbrito.com/posts/bookcat/" data-share-title="BOOKCAT is a cat-themed bookmark manager: save, organize…"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a2 2 0 002 2h12a2 2 0 002-2v-7M16 6l-4-4-4 4M12 2v13"/></svg><span>Share</span></button></footer>
+                </article>
+                <article class="post post--card" data-category="news">
+                    <header class="post-head">
+                        <img src="/perfil.png" alt="Jafet Brito" class="post-avatar" width="44" height="44" loading="lazy">
+                        <div>
+                            <p class="post-author">Jafet Brito</p>
+                            <p class="post-meta"><a href="/posts/updated-resume/"><time datetime="2026-11-13">November 13, 2026</time></a> · <span title="Public"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></span></p>
+                        </div>
+                    </header>
+                    <p class="post-text">📄 I updated my resume! You can now see my full background —10+ years in AI, full-stack development and the cloud— plus three versions by specialty: cybersecurity, engineering and AI. All of it in English, Spanish and French. <span class="post-tag">#Resume</span> <span class="post-tag">#AI</span> <span class="post-tag">#Cybersecurity</span></p>
+                    <a class="post-link" href="/cv/"><span class="post-link-domain">jafetbrito.com</span><span class="post-link-label">View my resume →</span></a>
+                    <footer class="post-actions"><a class="post-action" href="/posts/updated-resume/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg><span>View post</span></a><button type="button" class="post-action" data-share="https://jafetbrito.com/posts/updated-resume/" data-share-title="I updated my resume!"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a2 2 0 002 2h12a2 2 0 002-2v-7M16 6l-4-4-4 4M12 2v13"/></svg><span>Share</span></button></footer>
+                </article>
+                <article class="post post--card" data-category="apps">
+                    <header class="post-head">
+                        <img src="/perfil.png" alt="Jafet Brito" class="post-avatar" width="44" height="44" loading="lazy">
+                        <div>
+                            <p class="post-author">Jafet Brito</p>
+                            <p class="post-meta"><a href="/posts/cyberguardian-pro/"><time datetime="2026-11-13">November 13, 2026</time></a> · <span title="Public"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></span></p>
+                        </div>
+                    </header>
+                    <p class="post-text">🛡️ I launched CyberGuardian Pro: an assistant that walks you step by step through checking the security of your computer, phone, network, passwords and backups. Your data never leaves your device. Have you checked yours? <span class="post-tag">#Cybersecurity</span> <span class="post-tag">#Privacy</span></p>
+                    <a href="/posts/cyberguardian-pro/" class="post-media"><img src="/img/proyectos/cyberguardian.webp" alt="" loading="lazy" width="1200" height="750"></a><a class="post-link" href="https://rubicsdigitalsolutions.lovable.app/" target="_blank" rel="noopener noreferrer"><span class="post-link-domain">rubicsdigitalsolutions.lovable.app</span><span class="post-link-label">Try CyberGuardian Pro →</span></a>
+                    <footer class="post-actions"><a class="post-action" href="/posts/cyberguardian-pro/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg><span>View post</span></a><button type="button" class="post-action" data-share="https://jafetbrito.com/posts/cyberguardian-pro/" data-share-title="I launched CyberGuardian Pro: an assistant that walks you…"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12v7a2 2 0 002 2h12a2 2 0 002-2v-7M16 6l-4-4-4 4M12 2v13"/></svg><span>Share</span></button></footer>
+                </article>
+                </div>
+                <p class="mt-4"><a href="/posts/" class="project-link" style="--accent:#00f3ff;--accent-strong:#0e7490"><span data-i18n="postsAll">See all posts</span> →</a></p>
+            </section>
+
+            <!-- Apps que he creado (tarjetas sin enlace a las apps; cada una lleva a su publicación) -->
+            <section id="apps" class="reveal scroll-mt-24" aria-labelledby="sec-apps-title">
+                <h2 class="section-label mb-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+                    <span>Apps</span>
+                </h2>
+                <p class="text-2xl md:text-3xl font-black text-white leading-tight mb-6" id="sec-apps-title" data-i18n="appsHeadline">Apps I have built</p>
+                <div class="carousel-head">
+                    <h3 class="project-group" data-i18n="groupApps">Apps for mobile, Windows and browser</h3>
+                    <div class="carousel-nav">
+                        <button type="button" class="carousel-btn" data-dir="-1" data-target="track-groupApps" aria-label="Anterior"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"/></svg></button>
+                        <button type="button" class="carousel-btn" data-dir="1" data-target="track-groupApps" aria-label="Siguiente"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg></button>
+                    </div>
+                </div>
+                <div class="carousel-track" id="track-groupApps">
+                    <article class="project-feature app-card" style="--accent:#a78bfa;--accent-strong:#6d28d9">
+                        <div class="app-visual" aria-hidden="true">
+                            <span class="app-icon">⌨️</span>
+                            <span class="app-name">CatHash keyboard</span>
+                            <span class="app-platforms"><span>Android</span></span>
+                        </div>
+                        <div class="p-5 md:p-6 flex flex-col flex-1">
+                            <p class="project-kind" data-i18n="pCathashKind">App · Keyboard</p>
+                            <h3 class="text-xl font-black text-white mt-1">CatHash keyboard</h3>
+                            <p class="text-sm text-white/60 leading-relaxed mt-2" data-i18n="pCathashDesc">Android keyboard with no Internet permission: autocorrect, on-device AI translation, message encryption, emojis, stickers and stylish fonts.</p>
+                            <div class="flex flex-wrap gap-2 mt-4"><span class="tag-chip" data-i18n="pCathashTag1">Privacy</span><span class="tag-chip" data-i18n="pCathashTag2">Offline AI</span></div>
+                            <a href="/posts/cathash-keyboard/" class="project-link mt-5"><span data-i18n="pReadPost">Read the post</span><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
+                        </div>
+                    </article>
+                    <article class="project-feature app-card" style="--accent:#eab308;--accent-strong:#a16207">
+                        <div class="app-visual" aria-hidden="true">
+                            <span class="app-icon">📚</span>
+                            <span class="app-name">Alejandría</span>
+                            <span class="app-platforms"><span>Windows</span><span>Android</span></span>
+                        </div>
+                        <div class="p-5 md:p-6 flex flex-col flex-1">
+                            <p class="project-kind" data-i18n="pAlejandriaKind">App · Notes &amp; databases</p>
+                            <h3 class="text-xl font-black text-white mt-1">Alejandría</h3>
+                            <p class="text-sm text-white/60 leading-relaxed mt-2" data-i18n="pAlejandriaDesc">Private library of notes, databases and chats, all encrypted. Imports from Notion, Telegram, Obsidian and Markdown.</p>
+                            <div class="flex flex-wrap gap-2 mt-4"><span class="tag-chip" data-i18n="pAlejandriaTag1">Notion</span><span class="tag-chip" data-i18n="pAlejandriaTag2">Encryption</span></div>
+                            <a href="/posts/alejandria/" class="project-link mt-5"><span data-i18n="pReadPost">Read the post</span><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
+                        </div>
+                    </article>
+                    <article class="project-feature app-card" style="--accent:#22c55e;--accent-strong:#15803d">
+                        <div class="app-visual" aria-hidden="true">
+                            <span class="app-icon">📁</span>
+                            <span class="app-name">Matrix Explorer</span>
+                            <span class="app-platforms"><span>Android</span></span>
+                        </div>
+                        <div class="p-5 md:p-6 flex flex-col flex-1">
+                            <p class="project-kind" data-i18n="pMatrixKind">App · Files</p>
+                            <h3 class="text-xl font-black text-white mt-1">Matrix Explorer</h3>
+                            <p class="text-sm text-white/60 leading-relaxed mt-2" data-i18n="pMatrixDesc">File manager that looks like Windows with a Matrix aesthetic: folder tree, thumbnails and an encrypted vault for your private files.</p>
+                            <div class="flex flex-wrap gap-2 mt-4"><span class="tag-chip" data-i18n="pMatrixTag1">Android</span><span class="tag-chip" data-i18n="pMatrixTag2">Encrypted vault</span></div>
+                            <a href="/posts/matrix-explorer/" class="project-link mt-5"><span data-i18n="pReadPost">Read the post</span><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
             <!-- Anuncio: pega aquí el ID de bloque de AdSense en data-ad-slot (después del Blog) -->
             <aside class="ad-slot" aria-label="Publicidad">
                 <span class="ad-label" data-i18n="adLabel">Advertisement</span>
@@ -1219,7 +1231,7 @@
         </div>
     </aside>
 
-    <script src="/assets/chat/chat.js?v=202611132312" defer></script>
-    <script src="/script.js?v=202611132312"></script>
+    <script src="/assets/chat/chat.js?v=202611140238" defer></script>
+    <script src="/script.js?v=202611140238"></script>
 </body>
 </html>

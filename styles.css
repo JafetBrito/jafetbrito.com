@@ -1582,3 +1582,5 @@ html.light .course-done { color: #15803d; }
 .app-platforms { display: flex; gap: 6px; }
 .app-platforms span { padding: 3px 9px; border-radius: 999px; font: 600 11px 'Fira Code', monospace; color: #fff; background: rgba(0, 0, 0, 0.35); border: 1px solid rgba(255, 255, 255, 0.18); }
 .app-card .project-link { margin-top: auto; padding-top: 20px; }
+html.light .topnav-book { color: #0e7490 !important; }
+html.light .hire-book { color: #04121a !important; }

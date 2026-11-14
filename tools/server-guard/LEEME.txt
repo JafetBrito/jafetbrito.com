@@ -1,0 +1,43 @@
+GUARDIÁN DE jafetbrito.com — avisos por correo si algo cambia en el servidor
+===========================================================================
+
+Qué hace
+--------
+Cada hora revisa todos los archivos de public_html y los compara con la última versión que aprobaste.
+Si aparece, cambia o se borra cualquier archivo, te manda un correo a jafetbrito@rubicsdigitalsolutions.ca
+con la lista. Si encuentra algo peligroso (un .php u otro ejecutable, o código típico de virus) el asunto
+dice "🚨 POSIBLE VIRUS". No borra nada: solo avisa.
+
+Instalación en Hostinger (una sola vez, 5 minutos)
+--------------------------------------------------
+1. hPanel → Archivos → Administrador de archivos.
+   Entra a  domains/jafetbrito.com/  (donde está la carpeta public_html).
+2. Crea ahí una carpeta llamada  guard  (AL LADO de public_html, NO dentro) y sube guard.php.
+     domains/jafetbrito.com/
+        ├── guard/
+        │     └── guard.php
+        └── public_html/
+3. hPanel → Avanzado → Cron Jobs → Crear:
+     Tipo: PHP
+     Comando:  domains/jafetbrito.com/guard/guard.php
+       (si te pide la ruta completa:  /usr/bin/php /home/TU_USUARIO/domains/jafetbrito.com/guard/guard.php
+        tu usuario aparece arriba en el Administrador de archivos, empieza con "u")
+     Frecuencia: cada hora (0 * * * *)
+4. Espera a la siguiente hora: te llegará el correo "✅ Guardián activado". Si no llega, revisa spam
+   y marca el remitente guardian@jafetbrito.com como seguro.
+
+Cuando TÚ subas una versión nueva del sitio
+-------------------------------------------
+Te llegará un aviso de "Cambios". Para aprobar la versión nueva:
+  - Borra el archivo  guard/baseline.json  en el Administrador de archivos.
+  - En la siguiente hora se vuelve a crear con la versión actual y te llega "✅ Guardián activado".
+
+Si te llega "🚨 POSIBLE VIRUS" y no fuiste tú
+---------------------------------------------
+1. Cambia de inmediato las contraseñas de hPanel, FTP y del correo.
+2. Activa la verificación en dos pasos de Hostinger.
+3. Borra los archivos marcados con ⚠ (o borra todo public_html) y vuelve a subir el zip limpio.
+4. Borra guard/baseline.json para aprobar la versión limpia.
+5. Revisa en hPanel → Seguridad → Escáner de malware.
+
+Para configurar otro correo, cambia ALERT_EMAIL al inicio de guard.php.

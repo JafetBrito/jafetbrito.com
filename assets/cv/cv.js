@@ -36,7 +36,7 @@
 
     document.addEventListener('DOMContentLoaded', () => {
         const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
-        setTheme(load('theme') || (prefersLight ? 'light' : 'dark'), false);
+        setTheme(load('theme') || 'light', false);
 
         document.querySelectorAll('[data-save-lang]').forEach(a => a.addEventListener('click', () => save('lang', a.dataset.saveLang)));
         const themeBtn = document.querySelector('.cv-theme');

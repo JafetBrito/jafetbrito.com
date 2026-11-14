@@ -1,7 +1,11 @@
 <!DOCTYPE html>
-<html lang="es" class="dark">
+<html lang="es" class="light" data-theme="light">
 <head>
     <meta charset="UTF-8">
+    <!-- Tema: claro por defecto; si la persona eligió otro, se aplica antes de pintar la página -->
+    <script>
+        try { var th = localStorage.getItem('theme'); if (th === 'dark' || th === 'oliver') { document.documentElement.className = th === 'oliver' ? 'dark oliver' : 'dark'; document.documentElement.dataset.theme = th; } } catch (e) {}
+    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jafet Brito | Ciberseguridad, Inteligencia Artificial y Software a la Medida</title>
     <meta name="description" content="Jafet Brito, especialista en ciberseguridad e ingeniero de software. Pentesting, inteligencia artificial, automatización de procesos, software a la medida, aplicaciones y desarrollo web para empresas y personas.">
@@ -276,25 +280,6 @@
 
         <!-- SECTIONS -->
         <div class="space-y-8">
-
-            <!-- Posts: se escriben en src/posts.json y el build los pone aquí (texto en el HTML = mejor SEO) -->
-            <section id="posts" class="reveal scroll-mt-24" aria-labelledby="sec-posts-title">
-                <h2 class="section-label mb-3">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>
-                    <span data-i18n="postsLabel">Posts</span>
-                </h2>
-                <div class="carousel-head carousel-head--top">
-                    <p class="text-2xl md:text-3xl font-black text-white leading-tight" id="sec-posts-title" data-i18n="postsHeadline">Mis publicaciones</p>
-                    <div class="carousel-nav">
-                        <button type="button" class="carousel-btn" data-dir="-1" data-target="track-posts" aria-label="Anterior"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"/></svg></button>
-                        <button type="button" class="carousel-btn" data-dir="1" data-target="track-posts" aria-label="Siguiente"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg></button>
-                    </div>
-                </div>
-                <div class="carousel-track mt-5" id="track-posts">
-<!--POSTS-->
-                </div>
-                <p class="mt-4"><a href="/posts/" data-posts-all class="project-link" style="--accent:#00f3ff;--accent-strong:#0e7490"><span data-i18n="postsAll">Ver todas las publicaciones</span> →</a></p>
-            </section>
 
             <!-- Servicios -->
             <section id="servicios" class="reveal scroll-mt-24" aria-labelledby="sec-services">
@@ -668,58 +653,6 @@
                         </div>
                     </article>
                 </div>
-
-                <div class="carousel-head">
-                    <h3 class="project-group" data-i18n="groupApps">Apps para celular, Windows y navegador</h3>
-                    <div class="carousel-nav">
-                        <button type="button" class="carousel-btn" data-dir="-1" data-target="track-groupApps" aria-label="Anterior"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"/></svg></button>
-                        <button type="button" class="carousel-btn" data-dir="1" data-target="track-groupApps" aria-label="Siguiente"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg></button>
-                    </div>
-                </div>
-                <div class="carousel-track" id="track-groupApps">
-                    <article class="project-feature app-card" style="--accent:#a78bfa;--accent-strong:#6d28d9">
-                        <div class="app-visual" aria-hidden="true">
-                            <span class="app-icon">⌨️</span>
-                            <span class="app-name">CatHash keyboard</span>
-                            <span class="app-platforms"><span>Android</span></span>
-                        </div>
-                        <div class="p-5 md:p-6 flex flex-col flex-1">
-                            <p class="project-kind" data-i18n="pCathashKind">x</p>
-                            <h3 class="text-xl font-black text-white mt-1">CatHash keyboard</h3>
-                            <p class="text-sm text-white/60 leading-relaxed mt-2" data-i18n="pCathashDesc">x</p>
-                            <div class="flex flex-wrap gap-2 mt-4"><span class="tag-chip" data-i18n="pCathashTag1">x</span><span class="tag-chip" data-i18n="pCathashTag2">x</span></div>
-                            <a href="/posts/cathash-keyboard/" data-post="cathash-keyboard" class="project-link mt-5"><span data-i18n="pReadPost">Leer la publicación</span><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
-                        </div>
-                    </article>
-                    <article class="project-feature app-card" style="--accent:#eab308;--accent-strong:#a16207">
-                        <div class="app-visual" aria-hidden="true">
-                            <span class="app-icon">📚</span>
-                            <span class="app-name">Alejandría</span>
-                            <span class="app-platforms"><span>Windows</span><span>Android</span></span>
-                        </div>
-                        <div class="p-5 md:p-6 flex flex-col flex-1">
-                            <p class="project-kind" data-i18n="pAlejandriaKind">x</p>
-                            <h3 class="text-xl font-black text-white mt-1">Alejandría</h3>
-                            <p class="text-sm text-white/60 leading-relaxed mt-2" data-i18n="pAlejandriaDesc">x</p>
-                            <div class="flex flex-wrap gap-2 mt-4"><span class="tag-chip" data-i18n="pAlejandriaTag1">x</span><span class="tag-chip" data-i18n="pAlejandriaTag2">x</span></div>
-                            <a href="/posts/alejandria/" data-post="alejandria" class="project-link mt-5"><span data-i18n="pReadPost">Leer la publicación</span><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
-                        </div>
-                    </article>
-                    <article class="project-feature app-card" style="--accent:#22c55e;--accent-strong:#15803d">
-                        <div class="app-visual" aria-hidden="true">
-                            <span class="app-icon">📁</span>
-                            <span class="app-name">Matrix Explorer</span>
-                            <span class="app-platforms"><span>Android</span></span>
-                        </div>
-                        <div class="p-5 md:p-6 flex flex-col flex-1">
-                            <p class="project-kind" data-i18n="pMatrixKind">x</p>
-                            <h3 class="text-xl font-black text-white mt-1">Matrix Explorer</h3>
-                            <p class="text-sm text-white/60 leading-relaxed mt-2" data-i18n="pMatrixDesc">x</p>
-                            <div class="flex flex-wrap gap-2 mt-4"><span class="tag-chip" data-i18n="pMatrixTag1">x</span><span class="tag-chip" data-i18n="pMatrixTag2">x</span></div>
-                            <a href="/posts/matrix-explorer/" data-post="matrix-explorer" class="project-link mt-5"><span data-i18n="pReadPost">Leer la publicación</span><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
-                        </div>
-                    </article>
-                </div>
             </section>
 
             <!-- Anuncio: pega aquí el ID de bloque de AdSense en data-ad-slot (después de Proyectos) -->
@@ -1039,6 +972,85 @@
                             <h3 class="font-bold text-white leading-snug mt-2"><a href="https://jafetbrito.blog/posts/python" target="_blank" rel="noopener noreferrer" data-i18n="b6Title">🐍 Python Aumentado: El Libro que los Otros 9 Millones No Escribieron</a></h3>
                             <p class="text-sm text-white/60 leading-relaxed mt-2 line-clamp-3" data-i18n="b6Desc">El libro de Python más completo de 2026: desde cero hasta producción, con IA integrada en cada capítulo. Ciberseguridad, Data Science…</p>
                             <a href="https://jafetbrito.blog/posts/python" target="_blank" rel="noopener noreferrer" class="project-link mt-auto pt-4"><span data-i18n="bRead">Leer publicación</span><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Posts: se escriben en src/posts.json y el build los pone aquí (texto en el HTML = mejor SEO) -->
+            <section id="posts" class="reveal scroll-mt-24" aria-labelledby="sec-posts-title">
+                <h2 class="section-label mb-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/></svg>
+                    <span data-i18n="postsLabel">Posts</span>
+                </h2>
+                <div class="carousel-head carousel-head--top">
+                    <p class="text-2xl md:text-3xl font-black text-white leading-tight" id="sec-posts-title" data-i18n="postsHeadline">Mis publicaciones</p>
+                    <div class="carousel-nav">
+                        <button type="button" class="carousel-btn" data-dir="-1" data-target="track-posts" aria-label="Anterior"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"/></svg></button>
+                        <button type="button" class="carousel-btn" data-dir="1" data-target="track-posts" aria-label="Siguiente"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg></button>
+                    </div>
+                </div>
+                <div class="carousel-track mt-5" id="track-posts">
+<!--POSTS-->
+                </div>
+                <p class="mt-4"><a href="/posts/" data-posts-all class="project-link" style="--accent:#00f3ff;--accent-strong:#0e7490"><span data-i18n="postsAll">Ver todas las publicaciones</span> →</a></p>
+            </section>
+
+            <!-- Apps que he creado (tarjetas sin enlace a las apps; cada una lleva a su publicación) -->
+            <section id="apps" class="reveal scroll-mt-24" aria-labelledby="sec-apps-title">
+                <h2 class="section-label mb-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+                    <span>Apps</span>
+                </h2>
+                <p class="text-2xl md:text-3xl font-black text-white leading-tight mb-6" id="sec-apps-title" data-i18n="appsHeadline">Apps que he creado</p>
+                <div class="carousel-head">
+                    <h3 class="project-group" data-i18n="groupApps">Apps para celular, Windows y navegador</h3>
+                    <div class="carousel-nav">
+                        <button type="button" class="carousel-btn" data-dir="-1" data-target="track-groupApps" aria-label="Anterior"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"/></svg></button>
+                        <button type="button" class="carousel-btn" data-dir="1" data-target="track-groupApps" aria-label="Siguiente"><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7"/></svg></button>
+                    </div>
+                </div>
+                <div class="carousel-track" id="track-groupApps">
+                    <article class="project-feature app-card" style="--accent:#a78bfa;--accent-strong:#6d28d9">
+                        <div class="app-visual" aria-hidden="true">
+                            <span class="app-icon">⌨️</span>
+                            <span class="app-name">CatHash keyboard</span>
+                            <span class="app-platforms"><span>Android</span></span>
+                        </div>
+                        <div class="p-5 md:p-6 flex flex-col flex-1">
+                            <p class="project-kind" data-i18n="pCathashKind">x</p>
+                            <h3 class="text-xl font-black text-white mt-1">CatHash keyboard</h3>
+                            <p class="text-sm text-white/60 leading-relaxed mt-2" data-i18n="pCathashDesc">x</p>
+                            <div class="flex flex-wrap gap-2 mt-4"><span class="tag-chip" data-i18n="pCathashTag1">x</span><span class="tag-chip" data-i18n="pCathashTag2">x</span></div>
+                            <a href="/posts/cathash-keyboard/" data-post="cathash-keyboard" class="project-link mt-5"><span data-i18n="pReadPost">Leer la publicación</span><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
+                        </div>
+                    </article>
+                    <article class="project-feature app-card" style="--accent:#eab308;--accent-strong:#a16207">
+                        <div class="app-visual" aria-hidden="true">
+                            <span class="app-icon">📚</span>
+                            <span class="app-name">Alejandría</span>
+                            <span class="app-platforms"><span>Windows</span><span>Android</span></span>
+                        </div>
+                        <div class="p-5 md:p-6 flex flex-col flex-1">
+                            <p class="project-kind" data-i18n="pAlejandriaKind">x</p>
+                            <h3 class="text-xl font-black text-white mt-1">Alejandría</h3>
+                            <p class="text-sm text-white/60 leading-relaxed mt-2" data-i18n="pAlejandriaDesc">x</p>
+                            <div class="flex flex-wrap gap-2 mt-4"><span class="tag-chip" data-i18n="pAlejandriaTag1">x</span><span class="tag-chip" data-i18n="pAlejandriaTag2">x</span></div>
+                            <a href="/posts/alejandria/" data-post="alejandria" class="project-link mt-5"><span data-i18n="pReadPost">Leer la publicación</span><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
+                        </div>
+                    </article>
+                    <article class="project-feature app-card" style="--accent:#22c55e;--accent-strong:#15803d">
+                        <div class="app-visual" aria-hidden="true">
+                            <span class="app-icon">📁</span>
+                            <span class="app-name">Matrix Explorer</span>
+                            <span class="app-platforms"><span>Android</span></span>
+                        </div>
+                        <div class="p-5 md:p-6 flex flex-col flex-1">
+                            <p class="project-kind" data-i18n="pMatrixKind">x</p>
+                            <h3 class="text-xl font-black text-white mt-1">Matrix Explorer</h3>
+                            <p class="text-sm text-white/60 leading-relaxed mt-2" data-i18n="pMatrixDesc">x</p>
+                            <div class="flex flex-wrap gap-2 mt-4"><span class="tag-chip" data-i18n="pMatrixTag1">x</span><span class="tag-chip" data-i18n="pMatrixTag2">x</span></div>
+                            <a href="/posts/matrix-explorer/" data-post="matrix-explorer" class="project-link mt-5"><span data-i18n="pReadPost">Leer la publicación</span><svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg></a>
                         </div>
                     </article>
                 </div>

@@ -3,7 +3,8 @@
    ============================================== */
 
 // ---- STATE ----
-let currentLang = 'es';
+// Cada idioma es una página propia (/, /es/, /fr/): el idioma sale de <html lang>
+let currentLang = ['es', 'en', 'fr'].includes(document.documentElement.lang) ? document.documentElement.lang : 'en';
 
 const texts = {
     es: {
@@ -21,7 +22,7 @@ const texts = {
         pillWeb: "Desarrollo Web",
         heroHeadline: "Protejo tu negocio y construyo la tecnología que lo hace crecer.",
         heroText: "Soy especialista en ciberseguridad e ingeniero de software. Ayudo a empresas, emprendedores y personas a proteger su información, automatizar su trabajo con inteligencia artificial y convertir sus ideas en software y aplicaciones reales: seguros, rápidos y hechos a la medida.",
-        heroMission: "Mi misión es clara: crear un mundo digital más seguro, un proyecto a la vez.",
+        heroMission: "Mi misión es clara: crear un mundo digital más seguro, empezando por las personas que lo usan.",
         heroCtaServices: "Ver servicios",
         heroCtaContact: "Hablemos de tu proyecto",
         secB1: "Pruebas de penetración (pentesting) a sitios web, aplicaciones y redes",
@@ -178,7 +179,6 @@ const texts = {
         pfPlChip2: "Programación",
         pfPlChip3: "IA",
         pfPlBtn: "Ver mis cursos",
-        pfThmRankLabel: "Rango",
         pfThmText: "Laboratorios reales de hacking ético donde pongo a prueba mis habilidades.",
         pfThmBtn: "Ver perfil",
         pfHrText: "Retos de programación, algoritmos y resolución de problemas para mantener mis habilidades afiladas.",
@@ -190,7 +190,7 @@ const texts = {
         themeMenu: "Tema",
         themeDark: "Oscuro",
         themeLight: "Claro",
-        themeOliver: "Oliver",
+        themeOliver: "Naranja",
         pillApps: "Aplicaciones",
         appsTitle: "Aplicaciones móviles y web",
         appsTag: "Tu idea, convertida en una app que la gente usa.",
@@ -220,7 +220,7 @@ const texts = {
         navMenu: "Menú",
         cvLabel: "Hoja de vida",
         cvHeadline: "Mi hoja de vida, según lo que buscas",
-        cvIntro: "Tres versiones de mi currículum, cada una enfocada en una especialidad. En español, inglés y francés.",
+        cvIntro: "Mi currículum completo y tres versiones enfocadas en cada especialidad, en español, inglés y francés.",
         cvSecTitle: "Ciberseguridad",
         cvSecDesc: "Pentesting, auditorías, hacking ético y seguridad defensiva.",
         cvEngTitle: "Ingeniería de software",
@@ -230,7 +230,49 @@ const texts = {
         footerMade: "Creado por",
         statusLines: ["System Status: Óptimo. Encriptación de la realidad activa. 🛡️", "Escaneando vulnerabilidades… 0 amenazas encontradas ✅", "Compilando ideas en código… 100% ✔", "Oliver 🐱 revisando el firewall… todo en orden.", "Entrenando modelos de IA con café ☕…", "Conexión cifrada establecida 🔐 Bienvenido."],
         cvView: "Ver hoja de vida",
-        blogAll: "Ver todo el blog en jafetbrito.blog"
+        blogAll: "Ver todo el blog en jafetbrito.blog",
+        pGuardianKind: "Producto propio · Ciberseguridad",
+        pGuardianDesc: "Asistente de seguridad personal: revisa qué tan protegidos están tu computadora, tu celular, tu red, tus contraseñas y tus respaldos con listas de verificación paso a paso, explicadas en lenguaje sencillo y técnico, con notas separadas para ti y para tu equipo de TI. Todo se guarda solo en tu dispositivo.",
+        pGuardianTag1: "Ciberseguridad",
+        pGuardianTag2: "Auditoría",
+        pGuardianTag3: "Privacidad",
+        heroHumanLead: "La seguridad no es solo tecnología: es gente.",
+        heroHumanText: "La mayoría de los ataques no rompen un sistema, engañan a una persona: un correo urgente, una llamada que suena legítima, un enlace que parece de confianza. Por eso mi trabajo no se queda en el código. Te explico cómo piensan los atacantes, te ayudo a reconocer sus trucos antes de caer en ellos y creo herramientas y capacitaciones prácticas, como simulaciones de phishing y retos de hacking, para que tú y tu equipo se defiendan con confianza y sin tecnicismos.",
+        trainTitle: "Capacitación en ciberseguridad",
+        trainTag: "Tu equipo, tu mejor defensa.",
+        trainDesc: "Talleres y charlas prácticas para que tu equipo reconozca un engaño antes de caer en él. Aprenden cómo piensan los atacantes con ejemplos reales y ejercicios interactivos, explicados sin tecnicismos.",
+        trainB1: "Talleres de concientización para equipos y organizaciones",
+        trainB2: "Cómo detectar phishing, fraudes y suplantación de identidad",
+        trainB3: "Simulaciones y ejercicios prácticos con casos reales",
+        trainB4: "Ingeniería social: cómo manipulan los atacantes y cómo evitarlo",
+        trainB5: "Buenas prácticas de contraseñas, dispositivos y privacidad",
+        adLabel: "Publicidad",
+        coursesTitle: "Cursos destacados",
+        courseDone: "Curso completado", ytPlay: "Ver video", navBook: "Agenda", hireBook: "Agenda una llamada",
+        cs50xDesc: "Fundamentos de ciencias de la computación: algoritmos, estructuras de datos, memoria, C, Python, SQL y desarrollo web.",
+        cs50pDesc: "Programación en Python: funciones, condicionales, bucles, excepciones, bibliotecas, pruebas unitarias, expresiones regulares y programación orientada a objetos.",
+        cvGenTitle: "CV completo",
+        cvGenDesc: "Mi trayectoria completa: más de 10 años en inteligencia artificial, desarrollo full-stack y la nube, incluida mi experiencia en Amazon.",
+        cvGenView: "Ver CV completo",
+        postsLabel: "Posts",
+        postsHeadline: "Mis publicaciones",
+        postsAll: "Ver todas las publicaciones",
+        linkCopied: "¡Enlace copiado!",
+        footerPrivacy: "Política de privacidad",
+        groupApps: "Apps para celular, Windows y navegador",
+        pReadPost: "Leer la publicación",
+        pCathashKind: "App · Teclado",
+        pCathashDesc: "Teclado para Android sin permiso de Internet: corrector, traducción con IA dentro del celular, cifrado de mensajes, emojis, stickers y letras con estilo.",
+        pCathashTag1: "Privacidad",
+        pCathashTag2: "IA sin conexión",
+        pAlejandriaKind: "App · Notas y bases de datos",
+        pAlejandriaDesc: "Biblioteca privada de notas, bases de datos y chats, todo cifrado. Importa desde Notion, Telegram, Obsidian y Markdown.",
+        pAlejandriaTag1: "Notion",
+        pAlejandriaTag2: "Cifrado",
+        pMatrixKind: "App · Archivos",
+        pMatrixDesc: "Explorador de archivos con aspecto de Windows y estética Matrix: árbol de carpetas, miniaturas y una bóveda cifrada para tus archivos privados.",
+        pMatrixTag1: "Android",
+        pMatrixTag2: "Bóveda cifrada"
     },
     en: {
         label: 'ES',
@@ -247,7 +289,7 @@ const texts = {
         pillWeb: "Web Development",
         heroHeadline: "I protect your business and build the technology that makes it grow.",
         heroText: "I'm a cybersecurity specialist and software engineer. I help businesses, entrepreneurs and individuals protect their information, automate their work with artificial intelligence and turn their ideas into real software and apps: secure, fast and custom-built.",
-        heroMission: "My mission is simple: build a safer digital world, one project at a time.",
+        heroMission: "My mission is simple: build a safer digital world, starting with the people who use it.",
         heroCtaServices: "See services",
         heroCtaContact: "Let's talk about your project",
         secB1: "Penetration testing for websites, applications and networks",
@@ -404,7 +446,6 @@ const texts = {
         pfPlChip2: "Programming",
         pfPlChip3: "AI",
         pfPlBtn: "See my courses",
-        pfThmRankLabel: "Rank",
         pfThmText: "Real ethical hacking labs where I put my skills to the test.",
         pfThmBtn: "View profile",
         pfHrText: "Coding challenges, algorithms and problem solving to keep my skills sharp.",
@@ -416,7 +457,7 @@ const texts = {
         themeMenu: "Theme",
         themeDark: "Dark",
         themeLight: "Light",
-        themeOliver: "Oliver",
+        themeOliver: "Orange",
         pillApps: "Apps",
         appsTitle: "Mobile & web apps",
         appsTag: "Your idea, turned into an app people actually use.",
@@ -446,7 +487,7 @@ const texts = {
         navMenu: "Menu",
         cvLabel: "Resume",
         cvHeadline: "My resume, tailored to what you need",
-        cvIntro: "Three versions of my resume, each focused on one specialty. In Spanish, English and French.",
+        cvIntro: "My full resume plus three versions focused on each specialty, in English, Spanish and French.",
         cvSecTitle: "Cybersecurity",
         cvSecDesc: "Pentesting, audits, ethical hacking and defensive security.",
         cvEngTitle: "Software engineering",
@@ -456,7 +497,49 @@ const texts = {
         footerMade: "Created by",
         statusLines: ["System Status: Optimal. Reality encryption active. 🛡️", "Scanning for vulnerabilities… 0 threats found ✅", "Compiling ideas into code… 100% ✔", "Oliver 🐱 checking the firewall… all clear.", "Training AI models with coffee ☕…", "Encrypted connection established 🔐 Welcome."],
         cvView: "View resume",
-        blogAll: "See the full blog at jafetbrito.blog"
+        blogAll: "See the full blog at jafetbrito.blog",
+        pGuardianKind: "Own product · Cybersecurity",
+        pGuardianDesc: "Personal security assistant: check how well your computer, phone, network, passwords and backups are protected with step-by-step checklists, explained in plain and technical language, with separate notes for you and your IT team. Everything stays on your device.",
+        pGuardianTag1: "Cybersecurity",
+        pGuardianTag2: "Audit",
+        pGuardianTag3: "Privacy",
+        heroHumanLead: "Security isn't just technology: it's people.",
+        heroHumanText: "Most attacks don't break a system; they trick a person: an urgent email, a call that sounds legitimate, a link that looks trustworthy. That's why my work doesn't stop at the code. I explain how attackers think, help you spot their tricks before you fall for them, and build practical tools and training, like phishing simulations and hacking challenges, so you and your team can defend yourselves with confidence and without jargon.",
+        trainTitle: "Cybersecurity training",
+        trainTag: "Your team, your best defense.",
+        trainDesc: "Hands-on workshops and talks so your team can spot a scam before falling for it. They learn how attackers think through real examples and interactive exercises, explained without jargon.",
+        trainB1: "Awareness workshops for teams and organizations",
+        trainB2: "How to spot phishing, fraud and impersonation",
+        trainB3: "Simulations and hands-on exercises based on real cases",
+        trainB4: "Social engineering: how attackers manipulate people and how to stop it",
+        trainB5: "Good practices for passwords, devices and privacy",
+        adLabel: "Advertisement",
+        coursesTitle: "Featured courses",
+        courseDone: "Course completed", ytPlay: "Watch video", navBook: "Book a call", hireBook: "Book a call",
+        cs50xDesc: "Computer science fundamentals: algorithms, data structures, memory, C, Python, SQL and web development.",
+        cs50pDesc: "Programming in Python: functions, conditionals, loops, exceptions, libraries, unit tests, regular expressions and object-oriented programming.",
+        cvGenTitle: "Full resume",
+        cvGenDesc: "My complete background: 10+ years in artificial intelligence, full-stack development and the cloud, including my experience at Amazon.",
+        cvGenView: "View full resume",
+        postsLabel: "Posts",
+        postsHeadline: "Latest posts",
+        postsAll: "See all posts",
+        linkCopied: "Link copied!",
+        footerPrivacy: "Privacy policy",
+        groupApps: "Apps for mobile, Windows and browser",
+        pReadPost: "Read the post",
+        pCathashKind: "App · Keyboard",
+        pCathashDesc: "Android keyboard with no Internet permission: autocorrect, on-device AI translation, message encryption, emojis, stickers and stylish fonts.",
+        pCathashTag1: "Privacy",
+        pCathashTag2: "Offline AI",
+        pAlejandriaKind: "App · Notes & databases",
+        pAlejandriaDesc: "Private library of notes, databases and chats, all encrypted. Imports from Notion, Telegram, Obsidian and Markdown.",
+        pAlejandriaTag1: "Notion",
+        pAlejandriaTag2: "Encryption",
+        pMatrixKind: "App · Files",
+        pMatrixDesc: "File manager that looks like Windows with a Matrix aesthetic: folder tree, thumbnails and an encrypted vault for your private files.",
+        pMatrixTag1: "Android",
+        pMatrixTag2: "Encrypted vault"
     },
     fr: {
         label: "FR",
@@ -473,7 +556,7 @@ const texts = {
         pillWeb: "Développement web",
         heroHeadline: "Je protège votre entreprise et je crée la technologie qui la fait grandir.",
         heroText: "Je suis spécialiste en cybersécurité et ingénieur logiciel. J'aide les entreprises, les entrepreneurs et les particuliers à protéger leurs informations, à automatiser leur travail grâce à l'intelligence artificielle et à transformer leurs idées en logiciels et applications concrets : sécurisés, rapides et sur mesure.",
-        heroMission: "Ma mission est simple : bâtir un monde numérique plus sûr, un projet à la fois.",
+        heroMission: "Ma mission est simple : bâtir un monde numérique plus sûr, en commençant par les personnes qui l'utilisent.",
         heroCtaServices: "Voir les services",
         heroCtaContact: "Parlons de votre projet",
         secB1: "Tests d'intrusion (pentesting) de sites web, d'applications et de réseaux",
@@ -630,7 +713,6 @@ const texts = {
         pfPlChip2: "Programmation",
         pfPlChip3: "IA",
         pfPlBtn: "Voir mes cours",
-        pfThmRankLabel: "Rang",
         pfThmText: "De vrais laboratoires de hacking éthique où je mets mes compétences à l'épreuve.",
         pfThmBtn: "Voir le profil",
         pfHrText: "Défis de programmation, algorithmes et résolution de problèmes pour garder mes compétences affûtées.",
@@ -642,7 +724,7 @@ const texts = {
         themeMenu: "Thème",
         themeDark: "Sombre",
         themeLight: "Clair",
-        themeOliver: "Oliver",
+        themeOliver: "Orange",
         pillApps: "Applications",
         appsTitle: "Applications mobiles et web",
         appsTag: "Votre idée transformée en une application que les gens utilisent.",
@@ -672,7 +754,7 @@ const texts = {
         navMenu: "Menu",
         cvLabel: "CV",
         cvHeadline: "Mon CV, selon ce que vous recherchez",
-        cvIntro: "Trois versions de mon CV, chacune centrée sur une spécialité. En espagnol, anglais et français.",
+        cvIntro: "Mon CV complet et trois versions centrées sur chaque spécialité, en anglais, espagnol et français.",
         cvSecTitle: "Cybersécurité",
         cvSecDesc: "Pentesting, audits, hacking éthique et sécurité défensive.",
         cvEngTitle: "Ingénierie logicielle",
@@ -682,7 +764,49 @@ const texts = {
         footerMade: "Créé par",
         statusLines: ["État du système : optimal. Chiffrement de la réalité actif. 🛡️", "Analyse des vulnérabilités… 0 menace détectée ✅", "Compilation des idées en code… 100 % ✔", "Oliver 🐱 vérifie le pare-feu… tout est en ordre.", "Entraînement des modèles d'IA au café ☕…", "Connexion chiffrée établie 🔐 Bienvenue."],
         cvView: "Voir le CV",
-        blogAll: "Voir tout le blog sur jafetbrito.blog"
+        blogAll: "Voir tout le blog sur jafetbrito.blog",
+        pGuardianKind: "Produit maison · Cybersécurité",
+        pGuardianDesc: "Assistant de sécurité personnel : vérifiez le niveau de protection de votre ordinateur, téléphone, réseau, mots de passe et sauvegardes grâce à des listes de contrôle étape par étape, expliquées en langage simple et technique, avec des notes séparées pour vous et votre équipe informatique. Tout reste sur votre appareil.",
+        pGuardianTag1: "Cybersécurité",
+        pGuardianTag2: "Audit",
+        pGuardianTag3: "Confidentialité",
+        heroHumanLead: "La sécurité, ce n'est pas que de la technologie : ce sont des personnes.",
+        heroHumanText: "La plupart des attaques ne cassent pas un système, elles trompent une personne : un e-mail urgent, un appel qui semble légitime, un lien qui inspire confiance. C'est pourquoi mon travail ne s'arrête pas au code. Je vous explique comment pensent les attaquants, je vous aide à reconnaître leurs pièges avant d'y tomber et je crée des outils et des formations pratiques, comme des simulations d'hameçonnage et des défis de hacking, pour que vous et votre équipe puissiez vous défendre avec confiance et sans jargon.",
+        trainTitle: "Formation en cybersécurité",
+        trainTag: "Votre équipe, votre meilleure défense.",
+        trainDesc: "Des ateliers et des conférences pratiques pour que votre équipe reconnaisse une arnaque avant de tomber dans le piège. Elle apprend comment pensent les attaquants grâce à des exemples réels et des exercices interactifs, expliqués sans jargon.",
+        trainB1: "Ateliers de sensibilisation pour les équipes et les organisations",
+        trainB2: "Comment repérer l'hameçonnage, la fraude et l'usurpation d'identité",
+        trainB3: "Simulations et exercices pratiques basés sur des cas réels",
+        trainB4: "Ingénierie sociale : comment les attaquants manipulent et comment l'éviter",
+        trainB5: "Bonnes pratiques pour les mots de passe, les appareils et la vie privée",
+        adLabel: "Publicité",
+        coursesTitle: "Cours suivis",
+        courseDone: "Cours terminé", ytPlay: "Voir la vidéo", navBook: "Rendez-vous", hireBook: "Prendre rendez-vous",
+        cs50xDesc: "Fondamentaux de l'informatique : algorithmes, structures de données, mémoire, C, Python, SQL et développement web.",
+        cs50pDesc: "Programmation en Python : fonctions, conditions, boucles, exceptions, bibliothèques, tests unitaires, expressions régulières et programmation orientée objet.",
+        cvGenTitle: "CV complet",
+        cvGenDesc: "Mon parcours complet : plus de 10 ans en intelligence artificielle, développement full-stack et cloud, y compris mon expérience chez Amazon.",
+        cvGenView: "Voir le CV complet",
+        postsLabel: "Posts",
+        postsHeadline: "Mes publications",
+        postsAll: "Voir toutes les publications",
+        linkCopied: "Lien copié !",
+        footerPrivacy: "Politique de confidentialité",
+        groupApps: "Applis mobiles, Windows et navigateur",
+        pReadPost: "Lire la publication",
+        pCathashKind: "Appli · Clavier",
+        pCathashDesc: "Clavier Android sans autorisation Internet : correcteur, traduction IA sur l'appareil, chiffrement des messages, emojis, stickers et polices stylées.",
+        pCathashTag1: "Confidentialité",
+        pCathashTag2: "IA hors ligne",
+        pAlejandriaKind: "Appli · Notes et bases de données",
+        pAlejandriaDesc: "Bibliothèque privée de notes, bases de données et discussions, le tout chiffré. Import depuis Notion, Telegram, Obsidian et Markdown.",
+        pAlejandriaTag1: "Notion",
+        pAlejandriaTag2: "Chiffrement",
+        pMatrixKind: "Appli · Fichiers",
+        pMatrixDesc: "Gestionnaire de fichiers à l'allure de Windows avec une esthétique Matrix : arborescence, miniatures et coffre chiffré pour vos fichiers privés.",
+        pMatrixTag1: "Android",
+        pMatrixTag2: "Coffre chiffré"
     }
 };
 
@@ -933,7 +1057,7 @@ function initMenus() {
     document.addEventListener('click', (e) => { if (!e.target.closest('.nav-menu')) closeMenus(); });
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeMenus(); });
 
-    document.querySelectorAll('[data-lang-option]').forEach(b => b.addEventListener('click', () => setLanguage(b.dataset.langOption)));
+    document.querySelectorAll('[data-lang-option]').forEach(a => a.addEventListener('click', () => savePref('lang', a.dataset.langOption)));
     document.querySelectorAll('[data-theme-option]').forEach(b => b.addEventListener('click', () => setTheme(b.dataset.themeOption)));
 }
 
@@ -969,48 +1093,10 @@ function toggleTheme() {
     setTheme(document.documentElement.classList.contains('light') ? 'dark' : 'light');
 }
 
-// ---- LANGUAGE: es | en | fr ----
-const LANGS = ['es', 'en', 'fr'];
-
-function setLanguage(lang, { save = true } = {}) {
-    if (!texts[lang]) return;
-    currentLang = lang;
-    const data = texts[lang];
-
-    document.getElementById('lang-label').textContent = lang.toUpperCase();
-    document.getElementById('sec-sites').textContent = data.sites;
-    document.getElementById('sec-blog').textContent = data.blog;
-    document.getElementById('status-badge').textContent = data.badge;
-    document.documentElement.lang = lang;
-    document.querySelectorAll('[data-i18n]').forEach(el => {
-        const value = data[el.dataset.i18n];
-        if (value !== undefined) el.textContent = value;
-    });
-    document.querySelectorAll('[data-lang-option]').forEach(b => {
-        b.setAttribute('aria-checked', String(b.dataset.langOption === lang));
-    });
-
-    if (save) savePref('lang', lang);
-    closeMenus();
-    typeTexts();
-    runStatus();
-    updateNavLayout();
-}
-
-// Recorre los idiomas en orden (atajo)
-function toggleLanguage() {
-    setLanguage(LANGS[(LANGS.indexOf(currentLang) + 1) % LANGS.length]);
-}
-
-// Solo se usa el idioma que el visitante eligió antes: el HTML base es español (mejor para el SEO)
-function initLanguage() {
-    const saved = loadPref('lang');
-    if (LANGS.includes(saved) && saved !== 'es') setLanguage(saved, { save: false });
-}
-
 // ---- TOP NAV: resalta la sección visible ----
 function initNav() {
-    const links = [...document.querySelectorAll('.topnav-link')];
+    // Solo los enlaces a secciones de esta página (#...); "Agenda" lleva a otra página
+    const links = [...document.querySelectorAll('.topnav-link[href^="#"]')];
     const sections = links.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
     if (!sections.length) return;
 
@@ -1135,28 +1221,108 @@ function runStatus() {
     tick();
 }
 
+// ---- BARRA EN MÓVIL: se esconde al bajar y reaparece al subir o al llegar arriba ----
+function initNavAutoHide() {
+    const nav = document.querySelector('.topnav');
+    if (!nav) return;
+    const mobile = window.matchMedia('(max-width: 767px)');
+    let lastY = window.scrollY;
+    let ticking = false;
+
+    const update = () => {
+        ticking = false;
+        const y = window.scrollY;
+        const menuOpen = nav.classList.contains('is-open') || [...nav.querySelectorAll('.nav-menu')].some(m => !m.hidden);
+        if (!mobile.matches || y < 80 || menuOpen) nav.classList.remove('is-hidden');
+        else if (y > lastY + 6) nav.classList.add('is-hidden');
+        else if (y < lastY - 6) nav.classList.remove('is-hidden');
+        if (Math.abs(y - lastY) > 6 || y < 80) lastY = y;
+    };
+
+    window.addEventListener('scroll', () => {
+        if (!ticking) { ticking = true; requestAnimationFrame(update); }
+    }, { passive: true });
+}
+
 // ---- CAROUSELS ----
+function setupCarousel(track) {
+    const buttons = document.querySelectorAll(`.carousel-btn[data-target="${track.id}"]`);
+    const [prev, next] = buttons;
+
+    const update = () => {
+        const max = track.scrollWidth - track.clientWidth;
+        const overflow = max > 4;
+        buttons.forEach(b => { b.hidden = !overflow; });
+        prev.disabled = track.scrollLeft <= 4;
+        next.disabled = track.scrollLeft >= max - 4;
+    };
+
+    buttons.forEach(btn => btn.addEventListener('click', () => {
+        track.scrollBy({ left: Number(btn.dataset.dir) * track.clientWidth * 0.85 });
+    }));
+
+    track.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+}
+
 function initCarousels() {
-    document.querySelectorAll('.carousel-track').forEach(track => {
-        const buttons = document.querySelectorAll(`.carousel-btn[data-target="${track.id}"]`);
-        const [prev, next] = buttons;
+    document.querySelectorAll('.carousel-track').forEach(setupCarousel);
+}
 
-        const update = () => {
-            const max = track.scrollWidth - track.clientWidth;
-            const overflow = max > 4;
-            buttons.forEach(b => { b.hidden = !overflow; });
-            prev.disabled = track.scrollLeft <= 4;
-            next.disabled = track.scrollLeft >= max - 4;
-        };
-
-        buttons.forEach(btn => btn.addEventListener('click', () => {
-            track.scrollBy({ left: Number(btn.dataset.dir) * track.clientWidth * 0.85 });
-        }));
-
-        track.addEventListener('scroll', update, { passive: true });
-        window.addEventListener('resize', update);
-        update();
+// ---- ANUNCIOS (Google AdSense): cada bloque se activa solo si tiene su data-ad-slot ----
+// En la vista previa local (localhost) los bloques sin ID se muestran como espacio reservado.
+function initAds() {
+    const preview = ['localhost', '127.0.0.1'].includes(location.hostname);
+    document.querySelectorAll('.ad-slot').forEach(slot => {
+        const ins = slot.querySelector('ins.adsbygoogle');
+        if (ins && ins.dataset.adSlot) {
+            try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch { slot.remove(); }
+        } else if (preview) {
+            slot.classList.add('ad-slot--preview');
+        } else {
+            slot.remove();
+        }
     });
+}
+
+// ---- COMPARTIR POSTS: menú nativo del celular o copiar el enlace ----
+// ---- SHORTS DE YOUTUBE: se abren en una ventana con el reproductor (solo se carga al tocarlos) ----
+function initYtEmbeds() {
+    const shorts = document.querySelectorAll('.yt-short');
+    if (!shorts.length) return;
+    const modal = document.createElement('dialog');
+    modal.className = 'yt-modal';
+    modal.innerHTML = '<div class="yt-modal-frame"></div><button type="button" class="yt-modal-close" aria-label="' + ({ es: 'Cerrar', en: 'Close', fr: 'Fermer' }[currentLang] || 'Close') + '">✕</button>';
+    document.body.appendChild(modal);
+    const frame = modal.querySelector('.yt-modal-frame');
+    const close = () => { modal.close(); };
+    modal.addEventListener('close', () => { frame.replaceChildren(); });
+    modal.querySelector('.yt-modal-close').addEventListener('click', close);
+    modal.addEventListener('click', (e) => { if (e.target === modal) close(); });
+    shorts.forEach(btn => btn.addEventListener('click', () => {
+        const iframe = document.createElement('iframe');
+        iframe.src = `https://www.youtube-nocookie.com/embed/${btn.dataset.ytId}?autoplay=1&playsinline=1&rel=0`;
+        iframe.title = 'YouTube';
+        iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        iframe.allowFullscreen = true;
+        frame.replaceChildren(iframe);
+        modal.showModal();
+    }));
+}
+
+function initShare() {
+    document.querySelectorAll('[data-share]').forEach(btn => btn.addEventListener('click', async () => {
+        const url = btn.dataset.share;
+        try {
+            if (navigator.share) { await navigator.share({ url, title: btn.dataset.shareTitle || document.title }); return; }
+        } catch { return; }
+        try { await navigator.clipboard.writeText(url); } catch { /* sin portapapeles */ }
+        const label = btn.querySelector('span');
+        const before = label.textContent;
+        label.textContent = texts[currentLang].linkCopied;
+        setTimeout(() => { label.textContent = before; }, 1800);
+    }));
 }
 
 // ---- INIT ----
@@ -1164,7 +1330,6 @@ document.addEventListener('DOMContentLoaded', () => {
     runLoader();
     initTheme();
     initMenus();
-    initLanguage();
     initCursor();
     initMatrix();
     initTilt();
@@ -1172,7 +1337,11 @@ document.addEventListener('DOMContentLoaded', () => {
     initCarousels();
     initNav();
     initNavLayout();
+    initNavAutoHide();
     runStatus();
     initPromo();
+    initAds();
+    initShare();
+    initYtEmbeds();
     typeTexts();
 });

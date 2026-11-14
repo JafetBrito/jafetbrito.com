@@ -1446,3 +1446,139 @@ html.light .footer-link { color: #0e7490; }
     .social-btn { width: 42px; height: 42px; }
     .social-btn svg { width: 18px; height: 18px; }
 }
+
+/* Barra que se esconde al bajar en móvil (ver initNavAutoHide) */
+.topnav { transition: transform 0.3s ease, opacity 0.3s ease; }
+.topnav.is-hidden { transform: translateY(calc(-100% - 24px)); opacity: 0; pointer-events: none; }
+
+/* =============================================
+   NOVEDADES (se llenan desde assets/news.json)
+   ============================================= */
+.carousel-track > .news-card { width: min(84%, 320px); }
+
+.news-card {
+    display: flex;
+    flex-direction: column;
+    border-radius: 18px;
+    overflow: hidden;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    transition: border-color 0.3s ease, transform 0.2s ease;
+}
+
+.news-card:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--cyan) 45%, transparent); }
+.news-img { width: 100%; aspect-ratio: 16 / 8; object-fit: cover; object-position: top; }
+.news-body { display: flex; flex-direction: column; flex: 1; padding: 16px 18px 18px; }
+.news-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font: 600 11px 'Fira Code', monospace; color: var(--text-soft); text-transform: capitalize; }
+.news-tag { padding: 2px 9px; border-radius: 999px; color: var(--cyan); background: color-mix(in srgb, var(--cyan) 12%, transparent); text-transform: uppercase; letter-spacing: 0.06em; }
+.news-title { margin-top: 10px; font-size: 17px; font-weight: 900; line-height: 1.3; color: #fff; }
+.news-text { margin-top: 6px; font-size: 14px; line-height: 1.55; color: var(--text-soft); }
+.news-card .project-link { --accent: var(--cyan); --accent-strong: #0e7490; }
+
+html.light .news-card { background: #fff; border-color: rgba(15, 23, 42, 0.08); box-shadow: 0 10px 28px rgba(15, 23, 42, 0.07); }
+html.light .news-title { color: #0f172a; }
+html.light .news-meta, html.light .news-text { color: #475569; }
+html.light .news-tag { color: #0e7490; background: #ecfeff; }
+
+/* =============================================
+   CURSOS DESTACADOS
+   ============================================= */
+.course-card {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 18px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 3px solid #a51c30;
+}
+
+.course-badge { padding: 3px 10px; border-radius: 8px; font: 800 12px 'Fira Code', monospace; color: #fff; background: #a51c30; }
+.course-org { font: 600 12px 'Fira Code', monospace; color: var(--text-soft); }
+html.light .course-card { background: #fff; border-color: rgba(15, 23, 42, 0.08); border-top-color: #a51c30; box-shadow: 0 10px 28px rgba(15, 23, 42, 0.07); }
+html.light .course-org { color: #475569; }
+
+/* =============================================
+   ESPACIOS PUBLICITARIOS (AdSense)
+   ============================================= */
+.ad-slot {
+    padding: 10px 12px 12px;
+    border-radius: 16px;
+    background: var(--surface);
+    border: 1px dashed var(--border);
+}
+
+.ad-label { display: block; margin-bottom: 6px; font: 600 10px 'Fira Code', monospace; letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-soft); }
+html.light .ad-slot { background: #fff; }
+
+/* El anuncio emergente va a la izquierda para no chocar con la burbuja de contacto */
+.promo { right: auto; left: 20px; }
+
+@media (max-width: 640px) {
+    .promo { left: 14px; right: 14px; bottom: 84px; width: auto; }
+}
+
+/* CV completo: tarjeta destacada sobre las versiones por área */
+.cv-card--main { border-top-width: 4px; }
+html.light .cv-card--main { background: linear-gradient(90deg, #fefce8, #fff 60%); }
+
+/* Shorts de YouTube: miniaturas al pie de cada canal; al tocarlas se abren en un reproductor grande */
+.yt-shorts { margin-bottom: 16px; }
+.yt-shorts-label { display: flex; align-items: center; gap: 6px; margin: 0 0 10px; font: 700 11px 'Fira Code', monospace; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.6; }
+.yt-shorts-label svg { width: 12px; height: 12px; color: #ff0000; }
+.yt-shorts-row { display: flex; gap: 10px; }
+.yt-short { position: relative; flex: 0 0 auto; width: 118px; aspect-ratio: 9 / 16; padding: 0; border: 0; border-radius: 12px; overflow: hidden; cursor: pointer; background: #000; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35); transition: transform 0.2s ease, box-shadow 0.2s ease; }
+.yt-short:hover { transform: translateY(-3px); box-shadow: 0 12px 26px rgba(255, 0, 0, 0.25); }
+.yt-short img { width: 100%; height: 100%; object-fit: cover; }
+.yt-short-icon { position: absolute; top: 50%; left: 50%; width: 40px; transform: translate(-50%, -50%); }
+.yt-short-icon svg { display: block; width: 100%; height: auto; }
+
+.yt-modal { width: min(92vw, 420px); max-height: 92vh; padding: 0; border: 0; border-radius: 18px; overflow: visible; background: transparent; }
+.yt-modal::backdrop { background: rgba(0, 0, 0, 0.8); backdrop-filter: blur(4px); }
+.yt-modal-frame { width: 100%; aspect-ratio: 9 / 16; max-height: 86vh; border-radius: 18px; overflow: hidden; background: #000; }
+.yt-modal iframe { width: 100%; height: 100%; border: 0; display: block; }
+.yt-modal-close { position: absolute; top: -14px; right: -14px; width: 38px; height: 38px; border-radius: 50%; border: 0; cursor: pointer; font-size: 20px; line-height: 1; color: #000; background: #fff; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4); }
+@media (max-width: 480px) { .yt-modal-close { top: 8px; right: 8px; } }
+
+/* Cursos: solo se indica que están completados */
+.course-done { display: inline-flex; align-items: center; gap: 6px; margin: 0; font-size: 13px; font-weight: 700; color: #16a34a; }
+html.light .course-done { color: #15803d; }
+
+/* Agenda en el menú y en Contrátame */
+.topnav-book { color: var(--accent, #00f3ff) !important; font-weight: 800; }
+.hire-book { background: linear-gradient(135deg, #00f3ff, #0e7490) !important; color: #04121a !important; }
+
+/* Apps (Proyectos): portada con el icono hasta tener capturas */
+.app-visual {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 20% 15%, color-mix(in srgb, var(--accent) 55%, transparent), transparent 55%),
+        radial-gradient(circle at 85% 90%, color-mix(in srgb, var(--accent-strong) 60%, transparent), transparent 55%),
+        repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.035) 0 1px, transparent 1px 18px),
+        #0b0d10;
+    border-bottom: 1px solid var(--border);
+}
+.app-icon {
+    display: grid;
+    place-items: center;
+    width: 84px;
+    height: 84px;
+    border-radius: 24px;
+    font-size: 44px;
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.05));
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+    transition: transform 0.3s ease;
+}
+.app-card:hover .app-icon { transform: translateY(-4px) rotate(-4deg); }
+.app-name { font-weight: 900; font-size: 18px; color: #fff; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5); }
+.app-platforms { display: flex; gap: 6px; }
+.app-platforms span { padding: 3px 9px; border-radius: 999px; font: 600 11px 'Fira Code', monospace; color: #fff; background: rgba(0, 0, 0, 0.35); border: 1px solid rgba(255, 255, 255, 0.18); }
+.app-card .project-link { margin-top: auto; padding-top: 20px; }

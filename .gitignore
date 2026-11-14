@@ -1,0 +1,8 @@
+# Copias de trabajo de hojas de vida viejas (no son parte del sitio)
+EN_resumes/
+ES_hojas_de_vida/
+# Archivo temporal del generador de PDF
+tools/.pdf_jobs.json
+.claude/
+# PDF originales (ya no los usa el generador)
+src/cv/pdf/

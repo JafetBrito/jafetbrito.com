@@ -1,0 +1,48 @@
+{
+  "updated": "2026-11-13",
+  "es": {
+    "title": "Política de privacidad",
+    "intro": "Este sitio es el portafolio personal de Jafet Brito. Aquí te explico de forma clara qué datos se usan cuando lo visitas y quién los trata.",
+    "sections": [
+      ["Lo que este sitio no hace", "jafetbrito.com no tiene formularios, cuentas de usuario ni campos para subir archivos. El servidor del sitio no recibe ni guarda tus datos personales."],
+      ["Preferencias en tu navegador", "El idioma y el tema de colores que eliges se guardan en el almacenamiento local de tu navegador (localStorage) para recordarlos en tu próxima visita. No salen de tu dispositivo y puedes borrarlos desde la configuración de tu navegador."],
+      ["Publicidad de Google (AdSense)", "Este sitio puede mostrar anuncios de Google AdSense. Google y sus socios usan cookies para mostrar anuncios según tus visitas a este y otros sitios. Puedes desactivar la publicidad personalizada en la Configuración de anuncios de Google (https://adssettings.google.com) y conocer cómo usa Google la información en https://policies.google.com/technologies/ads. En la Unión Europea, el Reino Unido y Suiza se te pedirá tu consentimiento antes de usar cookies publicitarias."],
+      ["Citas con Cal.com", "Si agendas una llamada, el calendario y el formulario de la cita los proporciona Cal.com. Los datos que escribes ahí (nombre, correo y notas) los recibe Cal.com para confirmar la cita y avisarnos por correo. Consulta su política en https://cal.com/privacy."],
+      ["Videos de YouTube", "Los videos se cargan desde youtube-nocookie.com y solo cuando le das play. Desde ese momento se aplica la política de privacidad de Google."],
+      ["Contacto por WhatsApp, teléfono o correo", "Si me escribes o me llamas, uso tus datos solo para responderte y nunca los vendo ni los comparto con terceros."],
+      ["Otros servicios", "Las fuentes tipográficas se cargan desde Google Fonts. Los enlaces a otras redes y sitios (LinkedIn, Facebook, Instagram, GitHub, Google Play y otros) se rigen por sus propias políticas."],
+      ["Tus derechos", "Puedes pedirme en cualquier momento que te diga qué datos tengo sobre ti, que los corrija o que los borre. Escríbeme a jafetbrito@rubicsdigitalsolutions.ca."]
+    ],
+    "updated_label": "Última actualización"
+  },
+  "en": {
+    "title": "Privacy policy",
+    "intro": "This website is Jafet Brito's personal portfolio. Here is a plain explanation of what data is used when you visit it and who handles it.",
+    "sections": [
+      ["What this site does not do", "jafetbrito.com has no forms, user accounts or file uploads. The site's server does not receive or store your personal data."],
+      ["Preferences in your browser", "The language and color theme you choose are saved in your browser's local storage (localStorage) so they are remembered next time. They never leave your device, and you can delete them from your browser settings."],
+      ["Google advertising (AdSense)", "This site may show Google AdSense ads. Google and its partners use cookies to serve ads based on your visits to this and other websites. You can opt out of personalized advertising in Google Ad Settings (https://adssettings.google.com) and learn how Google uses information at https://policies.google.com/technologies/ads. In the European Union, the United Kingdom and Switzerland you will be asked for consent before advertising cookies are used."],
+      ["Bookings with Cal.com", "If you book a call, the calendar and booking form are provided by Cal.com. The details you enter there (name, email and notes) are received by Cal.com to confirm the booking and notify us by email. See their policy at https://cal.com/privacy."],
+      ["YouTube videos", "Videos load from youtube-nocookie.com and only when you press play. From that moment, Google's privacy policy applies."],
+      ["Contact by WhatsApp, phone or email", "If you message or call me, I use your details only to reply to you and never sell or share them with third parties."],
+      ["Other services", "Fonts are loaded from Google Fonts. Links to other networks and sites (LinkedIn, Facebook, Instagram, GitHub, Google Play and others) are governed by their own policies."],
+      ["Your rights", "You can ask me at any time what data I hold about you, to correct it or to delete it. Write to jafetbrito@rubicsdigitalsolutions.ca."]
+    ],
+    "updated_label": "Last updated"
+  },
+  "fr": {
+    "title": "Politique de confidentialité",
+    "intro": "Ce site est le portfolio personnel de Jafet Brito. Voici une explication claire des données utilisées lors de votre visite et de qui les traite.",
+    "sections": [
+      ["Ce que ce site ne fait pas", "jafetbrito.com n'a ni formulaires, ni comptes utilisateur, ni envoi de fichiers. Le serveur du site ne reçoit ni ne conserve vos données personnelles."],
+      ["Préférences dans votre navigateur", "La langue et le thème de couleurs que vous choisissez sont enregistrés dans le stockage local de votre navigateur (localStorage) pour être retrouvés lors de votre prochaine visite. Ils ne quittent jamais votre appareil et vous pouvez les supprimer dans les réglages du navigateur."],
+      ["Publicité Google (AdSense)", "Ce site peut afficher des annonces Google AdSense. Google et ses partenaires utilisent des cookies pour diffuser des annonces en fonction de vos visites sur ce site et d'autres. Vous pouvez désactiver la publicité personnalisée dans les Paramètres des annonces Google (https://adssettings.google.com) et découvrir comment Google utilise les informations sur https://policies.google.com/technologies/ads. Dans l'Union européenne, au Royaume-Uni et en Suisse, votre consentement vous sera demandé avant l'utilisation de cookies publicitaires."],
+      ["Rendez-vous avec Cal.com", "Si vous réservez un appel, l'agenda et le formulaire sont fournis par Cal.com. Les informations saisies (nom, e-mail et notes) sont reçues par Cal.com pour confirmer le rendez-vous et nous prévenir par e-mail. Consultez leur politique sur https://cal.com/privacy."],
+      ["Vidéos YouTube", "Les vidéos se chargent depuis youtube-nocookie.com et uniquement lorsque vous lancez la lecture. À partir de ce moment, la politique de confidentialité de Google s'applique."],
+      ["Contact par WhatsApp, téléphone ou e-mail", "Si vous m'écrivez ou m'appelez, j'utilise vos coordonnées uniquement pour vous répondre et ne les vends ni ne les partage jamais."],
+      ["Autres services", "Les polices sont chargées depuis Google Fonts. Les liens vers d'autres réseaux et sites (LinkedIn, Facebook, Instagram, GitHub, Google Play, etc.) sont régis par leurs propres politiques."],
+      ["Vos droits", "Vous pouvez à tout moment me demander quelles données je détiens à votre sujet, les faire corriger ou supprimer. Écrivez à jafetbrito@rubicsdigitalsolutions.ca."]
+    ],
+    "updated_label": "Dernière mise à jour"
+  }
+}

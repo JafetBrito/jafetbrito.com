@@ -1,0 +1,217 @@
+[
+  {
+    "category": "books",
+    "slug": {
+      "en": "linux-el-pinguino-book",
+      "es": "libro-linux-el-pinguino",
+      "fr": "livre-linux-el-pinguino"
+    },
+    "date": "2026-11-13",
+    "image": "https://play.google.com/books/publisher/content/images/frontcover/2MYWEgAAQBAJ?fife=w480-h720",
+    "image_alt": "Linux el Pingüino · Guía de Linux 2026–2027",
+    "cover": true,
+    "text": {
+      "en": "📘 My book is out! «Linux el Pingüino: Guía de Linux 2026–2027» is now on Google Play Books. 350 pages (in Spanish) that take you from your first terminal to running your own server: 20 chapters, 100+ hands-on exercises, capture-the-flag challenges and a certification guide (LPIC-1, Linux+, RHCSA). No prior experience needed. #Linux #Book #Cybersecurity",
+      "es": "📘 ¡Publiqué mi libro! «Linux el Pingüino: Guía de Linux 2026–2027» ya está en Google Play Libros. Son 350 páginas que te llevan desde tu primera terminal hasta administrar tu propio servidor: 20 capítulos, más de 100 ejercicios prácticos, retos tipo captura la bandera y una guía de certificaciones (LPIC-1, Linux+, RHCSA). No necesitas experiencia previa. #Linux #Libro #Ciberseguridad",
+      "fr": "📘 Mon livre est sorti ! « Linux el Pingüino : Guía de Linux 2026–2027 » est disponible sur Google Play Livres. 350 pages (en espagnol) pour aller de votre premier terminal à l'administration de votre propre serveur : 20 chapitres, plus de 100 exercices pratiques, des défis de type capture the flag et un guide des certifications (LPIC-1, Linux+, RHCSA). Aucune expérience requise. #Linux #Livre #Cybersécurité"
+    },
+    "link": {
+      "url": "https://play.google.com/store/books/details?id=2MYWEgAAQBAJ",
+      "label": {
+        "en": "Get it on Google Play",
+        "es": "Ver en Google Play",
+        "fr": "Voir sur Google Play"
+      }
+    }
+  },
+  {
+    "category": "apps",
+    "slug": {
+      "en": "cathash-keyboard",
+      "es": "teclado-cathash",
+      "fr": "clavier-cathash"
+    },
+    "date": "2026-11-13",
+    "text": {
+      "en": "⌨️ I built CatHash, an Android keyboard that works without Internet permission: what you type stays on your phone. It includes autocorrect, AI translation that runs on the phone itself, message encryption, emojis, stickers and stylish fonts. #Android #Privacy #AI",
+      "es": "⌨️ Creé CatHash, un teclado para Android que funciona sin permiso de Internet: lo que escribes se queda en tu teléfono. Trae corrector, traducción con IA que corre en el propio celular, cifrado de mensajes, emojis, stickers y letras con estilo. #Android #Privacidad #IA",
+      "fr": "⌨️ J'ai créé CatHash, un clavier Android qui fonctionne sans autorisation Internet : ce que vous tapez reste sur votre téléphone. Il inclut un correcteur, une traduction par IA qui tourne sur le téléphone lui-même, le chiffrement des messages, des emojis, des stickers et des polices stylées. #Android #Confidentialité #IA"
+    }
+  },
+  {
+    "category": "apps",
+    "slug": {
+      "en": "alejandria",
+      "es": "alejandria",
+      "fr": "alejandria"
+    },
+    "date": "2026-11-13",
+    "text": {
+      "en": "📚 Alejandría is my private library for Windows and Android: notes, databases and chats, all encrypted and only yours. It imports what you already have in Notion, Telegram, Obsidian or Markdown, and capturing an idea is as quick as texting yourself. #Notion #Privacy #Productivity",
+      "es": "📚 Alejandría es mi biblioteca privada para Windows y Android: notas, bases de datos y chats, todo cifrado y solo tuyo. Importa lo que ya tienes en Notion, Telegram, Obsidian o Markdown, y capturar una idea cuesta lo mismo que mandarte un mensaje. #Notion #Privacidad #Productividad",
+      "fr": "📚 Alejandría est ma bibliothèque privée pour Windows et Android : notes, bases de données et discussions, le tout chiffré et rien qu'à vous. Elle importe ce que vous avez déjà dans Notion, Telegram, Obsidian ou Markdown, et noter une idée est aussi rapide que s'envoyer un message. #Notion #Confidentialité #Productivité"
+    }
+  },
+  {
+    "category": "apps",
+    "slug": {
+      "en": "catvis-by-marea",
+      "es": "catvis-by-marea",
+      "fr": "catvis-by-marea"
+    },
+    "date": "2026-11-13",
+    "text": {
+      "en": "🌊 CatVis by MAREA is a pixel-art dashboard to stop forgetting things: CatVis, an orange kitten, guides you stop by stop through your AI tools, inboxes and social networks, with subtasks, talking alarms and RPG-style progress. It syncs with Notion. #Productivity #Notion #PixelArt",
+      "es": "🌊 CatVis by MAREA es un tablero con estilo pixel art para dejar de olvidar pendientes: CatVis, un gatito naranja, te guía parada por parada por tus IA, correos y redes, con subtareas, alarmas que hablan y progreso estilo RPG. Se sincroniza con Notion. #Productividad #Notion #PixelArt",
+      "fr": "🌊 CatVis by MAREA est un tableau de bord en pixel art pour ne plus rien oublier : CatVis, un chaton orange, vous guide étape par étape dans vos IA, vos e-mails et vos réseaux, avec des sous-tâches, des alarmes qui parlent et une progression façon RPG. Il se synchronise avec Notion. #Productivité #Notion #PixelArt"
+    }
+  },
+  {
+    "category": "apps",
+    "slug": {
+      "en": "matrix-explorer",
+      "es": "matrix-explorer",
+      "fr": "matrix-explorer"
+    },
+    "date": "2026-11-13",
+    "text": {
+      "en": "🟩 Matrix Explorer is an Android file manager that looks like Windows with a Matrix aesthetic: folder tree, thumbnails, copy and paste, and an encrypted vault for your private files. #Android #Matrix #Security",
+      "es": "🟩 Matrix Explorer es un explorador de archivos para Android con aspecto de Windows y estética Matrix: árbol de carpetas, miniaturas, copiar y pegar, y una bóveda cifrada para tus archivos privados. #Android #Matrix #Seguridad",
+      "fr": "🟩 Matrix Explorer est un gestionnaire de fichiers Android à l'allure de Windows avec une esthétique Matrix : arborescence des dossiers, miniatures, copier-coller et un coffre chiffré pour vos fichiers privés. #Android #Matrix #Sécurité"
+    }
+  },
+  {
+    "category": "apps",
+    "slug": {
+      "en": "bookcat",
+      "es": "bookcat",
+      "fr": "bookcat"
+    },
+    "date": "2026-11-13",
+    "text": {
+      "en": "🐱 BOOKCAT is a cat-themed bookmark manager: save, organize and find your favorite links in one place, and install it like an app. #Productivity #Cats",
+      "es": "🐱 BOOKCAT es un gestor de marcadores con temática felina: guarda, ordena y encuentra tus enlaces favoritos en un solo lugar, y se instala como app. #Productividad #Gatos",
+      "fr": "🐱 BOOKCAT est un gestionnaire de favoris sur le thème des chats : enregistrez, organisez et retrouvez vos liens préférés au même endroit, et installez-le comme une appli. #Productivité #Chats"
+    }
+  },
+  {
+    "category": "news",
+    "slug": {
+      "en": "updated-resume",
+      "es": "cv-actualizado",
+      "fr": "cv-mis-a-jour"
+    },
+    "date": "2026-11-13",
+    "text": {
+      "en": "📄 I updated my resume! You can now see my full background —10+ years in AI, full-stack development and the cloud— plus three versions by specialty: cybersecurity, engineering and AI. All of it in English, Spanish and French. #Resume #AI #Cybersecurity",
+      "es": "📄 ¡Actualicé mi CV! Ahora puedes ver mi trayectoria completa —más de 10 años en IA, desarrollo full-stack y la nube— y tres versiones por especialidad: ciberseguridad, ingeniería e IA. Todo en español, inglés y francés. #CV #IA #Ciberseguridad",
+      "fr": "📄 J'ai mis à jour mon CV ! Vous pouvez maintenant découvrir mon parcours complet —plus de 10 ans en IA, développement full-stack et cloud— ainsi que trois versions par spécialité : cybersécurité, ingénierie et IA. Le tout en anglais, espagnol et français. #CV #IA #Cybersécurité"
+    },
+    "link": {
+      "url": {
+        "en": "/cv/",
+        "es": "/es/cv/",
+        "fr": "/fr/cv/"
+      },
+      "label": {
+        "en": "View my resume",
+        "es": "Ver mi CV",
+        "fr": "Voir mon CV"
+      }
+    }
+  },
+  {
+    "category": "apps",
+    "slug": {
+      "en": "cyberguardian-pro",
+      "es": "cyberguardian-pro",
+      "fr": "cyberguardian-pro"
+    },
+    "date": "2026-11-13",
+    "image": "/img/proyectos/cyberguardian.webp",
+    "text": {
+      "en": "🛡️ I launched CyberGuardian Pro: an assistant that walks you step by step through checking the security of your computer, phone, network, passwords and backups. Your data never leaves your device. Have you checked yours? #Cybersecurity #Privacy",
+      "es": "🛡️ Lancé CyberGuardian Pro: un asistente que te guía paso a paso para revisar la seguridad de tu computadora, tu celular, tu red, tus contraseñas y tus respaldos. Tus datos nunca salen de tu dispositivo. ¿Ya revisaste los tuyos? #Ciberseguridad #Privacidad",
+      "fr": "🛡️ J'ai lancé CyberGuardian Pro : un assistant qui vous guide pas à pas pour vérifier la sécurité de votre ordinateur, téléphone, réseau, mots de passe et sauvegardes. Vos données ne quittent jamais votre appareil. Avez-vous vérifié les vôtres ? #Cybersécurité #Confidentialité"
+    },
+    "link": {
+      "url": "https://rubicsdigitalsolutions.lovable.app/",
+      "label": {
+        "en": "Try CyberGuardian Pro",
+        "es": "Probar CyberGuardian Pro",
+        "fr": "Essayer CyberGuardian Pro"
+      }
+    }
+  },
+  {
+    "category": "news",
+    "slug": {
+      "en": "cybersecurity-training",
+      "es": "capacitacion-ciberseguridad",
+      "fr": "formation-cybersecurite"
+    },
+    "date": "2026-11-13",
+    "text": {
+      "en": "👥 Most attacks don't start on a server; they start in an inbox. That's why I now offer training for teams: hands-on workshops to spot phishing, fraud and social engineering before anyone falls for it. Message me if you want to bring it to your company. #Phishing #SecurityAwareness",
+      "es": "👥 La mayoría de los ataques no empiezan en un servidor, empiezan en una bandeja de entrada. Por eso ahora ofrezco capacitaciones para equipos: talleres prácticos para detectar phishing, fraudes e ingeniería social antes de caer. Escríbeme si quieres llevarla a tu empresa. #Phishing #Capacitación",
+      "fr": "👥 La plupart des attaques ne commencent pas sur un serveur, mais dans une boîte de réception. C'est pourquoi je propose désormais des formations pour les équipes : des ateliers pratiques pour repérer l'hameçonnage, la fraude et l'ingénierie sociale avant de tomber dans le piège. Écrivez-moi pour l'organiser dans votre entreprise. #Hameçonnage #Sensibilisation"
+    },
+    "link": {
+      "url": {
+        "en": "/#contratame",
+        "es": "/es/#contratame",
+        "fr": "/fr/#contratame"
+      },
+      "label": {
+        "en": "Book a training",
+        "es": "Pedir una capacitación",
+        "fr": "Demander une formation"
+      }
+    }
+  },
+  {
+    "category": "apps",
+    "slug": {
+      "en": "oliver-academy",
+      "es": "oliver-academy",
+      "fr": "oliver-academy"
+    },
+    "date": "2026-11-13",
+    "image": "/img/proyectos/oliver-academy.webp",
+    "text": {
+      "en": "🐱 Oliver Academy is open: 80+ courses, each with its own AI mascot that guides you lesson by lesson. Create a free account and try the first lessons of every course. #OliverAcademy #Education #AI",
+      "es": "🐱 Oliver Academy ya está abierta: más de 80 cursos, cada uno con su propia mascota con IA que te acompaña clase por clase. Crea tu cuenta gratis y prueba las primeras clases de cada curso. #OliverAcademy #Educación #IA",
+      "fr": "🐱 Oliver Academy est ouverte : plus de 80 cours, chacun avec sa propre mascotte IA qui vous accompagne leçon après leçon. Créez un compte gratuit et essayez les premières leçons de chaque cours. #OliverAcademy #Éducation #IA"
+    },
+    "link": {
+      "url": "https://escuela-theta.vercel.app",
+      "label": {
+        "en": "Visit Oliver Academy",
+        "es": "Visitar Oliver Academy",
+        "fr": "Visiter Oliver Academy"
+      }
+    }
+  },
+  {
+    "category": "news",
+    "slug": {
+      "en": "guides-on-the-blog",
+      "es": "guias-en-el-blog",
+      "fr": "guides-sur-le-blog"
+    },
+    "date": "2026-11-13",
+    "text": {
+      "en": "✍️ On jafetbrito.blog I share complete guides: a cybersecurity roadmap, an OSINT arsenal, research on prompt engineering and much more, all explained so anyone can follow along. #OSINT #PromptEngineering #Blog",
+      "es": "✍️ En jafetbrito.blog comparto guías completas: un roadmap de ciberseguridad, un arsenal OSINT, investigación sobre prompt engineering y mucho más, todo explicado para que cualquiera lo entienda. #OSINT #PromptEngineering #Blog",
+      "fr": "✍️ Sur jafetbrito.blog, je partage des guides complets : une feuille de route en cybersécurité, un arsenal OSINT, des recherches sur le prompt engineering et bien plus, le tout expliqué pour que chacun puisse suivre. #OSINT #PromptEngineering #Blog"
+    },
+    "link": {
+      "url": "https://jafetbrito.blog",
+      "label": {
+        "en": "Read the blog",
+        "es": "Leer el blog",
+        "fr": "Lire le blog"
+      }
+    }
+  }
+]
